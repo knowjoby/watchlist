@@ -9,13 +9,6 @@
       "date": "2026-12-11"
     },
     {
-      "title": "Deepthi Mathew, deepudeepthi0809@gmail.com, : select to continue with current account",
-      "type": "unsorted",
-      "status": "watching",
-      "platform": "Netflix",
-      "date": "2026-12-11"
-    },
-    {
       "title": "The Office [US]",
       "type": "series",
       "status": "paused",
@@ -39,15 +32,6 @@
       "date": "2026-12-10",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d9595db409161333f2238fd695ba9877d5f2f0f498c8fc95bcddfb2adb063f01.jpg",
       "updated": "2026-12-10T11:55:59.488Z"
-    },
-    {
-      "title": "Episode 8",
-      "type": "series",
-      "status": "watching",
-      "platform": "Netflix",
-      "date": "2026-12-10",
-      "rating": 10.0,
-      "updated": "2026-12-10T15:02:56.405Z"
     },
     {
       "title": "Agent Kim Reactivated",
@@ -749,6 +733,14 @@
       "platform": "Hotstar",
       "rating": 9.0,
       "updated": "2026-11-23T17:28:22.113Z"
+    },
+    {
+      "title": "Episode 8",
+      "type": "series",
+      "status": "logged",
+      "platform": "Netflix",
+      "rating": 10.0,
+      "updated": "2026-12-10T15:02:56.405Z"
     }
   ]
 }
