@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "title": "Final Table",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-12",
+      "minutes": 3,
+      "progress": 81,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/d9595db409161333f2238fd695ba9877d5f2f0f498c8fc95bcddfb2adb063f01.jpg",
+      "updated": "2026-12-10T11:55:59.488Z"
+    },
     {
       "title": "It's Okay to Not Be Okay",
       "type": "series",
@@ -35,15 +46,6 @@
       "platform": "Netflix",
       "date": "2026-12-10",
       "updated": "2026-12-10T13:07:54.440Z"
-    },
-    {
-      "title": "Final Table",
-      "type": "series",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-10",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/d9595db409161333f2238fd695ba9877d5f2f0f498c8fc95bcddfb2adb063f01.jpg",
-      "updated": "2026-12-10T11:55:59.488Z"
     },
     {
       "title": "The WONDERfools",
