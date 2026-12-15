@@ -16,6 +16,10 @@ h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);letter-spacing:-.02em}
 .sub a{color:var(--accent)}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:16px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
+.langs{border-bottom:0;margin-bottom:10px;gap:6px}
+.tabs.langs a{border:1px solid var(--line);border-radius:999px;margin:0;padding:7px 14px;font-size:15px}
+.tabs.langs a[aria-selected=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tabs.langs a[aria-selected=true] span{color:var(--bg);opacity:.75}
 .tabs a{flex:none;padding:10px 14px;color:var(--muted);text-decoration:none;font-size:15px;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
 .tabs a[aria-selected=true]{color:var(--fg);border-color:var(--fg);font-weight:600}
 .tabs a span{font-size:12px;color:var(--muted);margin-left:5px;font-weight:400}
@@ -56,6 +60,7 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;display:flex;flex-wrap:
 <main>
 <h1>Watchlist</h1>
 <p class="sub">Movies and web series I've been watching, synced from my Obsidian Movies &amp; Series log. More of my <a href="https://knowjoby.github.io/creations/">creations</a>.</p>
+<nav class="tabs langs" role="tablist" aria-label="Language" id="langs"></nav>
 <nav class="tabs" role="tablist" aria-label="Viewing status" id="tabs"></nav>
 <div class="filters" role="group" aria-label="Filter" id="filters"></div>
 <p class="count" id="count"></p>
@@ -71,7 +76,9 @@ const kind={series:"Series",movie:"Movie",unsorted:"Not yet sorted"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const hm=m=>m>=60?`${Math.floor(m/60)}h ${m%60}m`:`${m}m`;
 try{localStorage.removeItem("wl_token")}catch{}
-let items=[],tab="watching",type="all",plat="";
+const LANGS=["Korean","English","British","Tamil","Malayalam","Hindi","Chinese"];
+let all=[],items=[],lang="all",tab="watching",type="all",plat="";
+const slug=l=>l.toLowerCase();
 const byDate=(a,b)=>(b.date||"").localeCompare(a.date||"")||a.title.localeCompare(b.title);
 const sorter=t=>t==="watched"?(a,b)=>(b.rating||0)-(a.rating||0)||byDate(a,b):byDate;
 // Watched (finished) and Want to watch (chosen in Obsidian) show just the date — no progress bar, % or time played.
@@ -87,8 +94,13 @@ ${i.progress!=null?`<div class="bar" aria-hidden="true"><span style="width:${i.p
 ${hold[i.status]?`<div class="meta"><span class="tag">${hold[i.status]}</span></div>`:""}
 </li>`;
 function render(){
+  const langs=[["all","All"],...LANGS.filter(l=>all.some(i=>i.language===l)).map(l=>[slug(l),l])];if(all.some(i=>!i.language))langs.push(["other","Other"]);
+  if(!langs.some(([k])=>k===lang))lang="all";
+  const inLang=i=>lang==="all"||(lang==="other"?!i.language:slug(i.language||"")===lang);
+  items=all.filter(inLang);
+  document.getElementById("langs").innerHTML=langs.map(([k,l])=>`<a href="#${k}/${tab}" role="tab" aria-selected="${k===lang}">${esc(l)}<span>${all.filter(i=>k==="all"||(k==="other"?!i.language:slug(i.language||"")===k)).length}</span></a>`).join("");
   const T=TABS.find(t=>t[0]===tab)||TABS[0];
-  document.getElementById("tabs").innerHTML=TABS.map(([k,l,fn])=>`<a href="#${k}" role="tab" aria-selected="${k===T[0]}">${l}<span>${items.filter(fn).length}</span></a>`).join("");
+  document.getElementById("tabs").innerHTML=TABS.map(([k,l,fn])=>`<a href="#${lang}/${k}" role="tab" aria-selected="${k===T[0]}">${l}<span>${items.filter(fn).length}</span></a>`).join("");
   const inTab=items.filter(T[2]);
   const plats=[...new Set(inTab.map(i=>i.platform).filter(Boolean))].sort();
   if(plat&&!plats.includes(plat))plat="";
@@ -100,13 +112,13 @@ function render(){
   document.getElementById("count").textContent=`${shown.length} title${shown.length===1?"":"s"}`;
   document.getElementById("empty").hidden=shown.length>0;
   let more="";
-  if(T[0]==="watching"&&type==="all"&&!plat){const done=items.filter(TABS.find(t=>t[0]==="watched")[2]).sort(byDate);if(done.length)more=`<h3 class="more">Recently watched</h3><ul class="grid">${done.slice(0,5).map(card).join("")}</ul>`+(done.length>5?`<a class="morebtn" href="#watched">More watched <span>${done.length}</span></a>`:"")}
+  if(T[0]==="watching"&&type==="all"&&!plat){const done=items.filter(TABS.find(t=>t[0]==="watched")[2]).sort(byDate);if(done.length)more=`<h3 class="more">Recently watched</h3><ul class="grid">${done.slice(0,5).map(card).join("")}</ul>`+(done.length>5?`<a class="morebtn" href="#${lang}/watched">More watched <span>${done.length}</span></a>`:"")}
   document.getElementById("more").innerHTML=more;
 }
 document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const [g,v]=[b.dataset.k.slice(0,1),b.dataset.k.slice(2)];if(g==="t")type=v;else plat=plat===v?"":v;render()});
-function route(){const h=location.hash.slice(1);tab=TABS.some(t=>t[0]===h)?h:"watching";type="all";plat="";render()}
+function route(){const h=location.hash.slice(1).split("/");const [l,t]=h.length>1?h:["all",h[0]];lang=l||"all";tab=TABS.some(x=>x[0]===t)?t:"watching";type="all";plat="";render()}
 window.addEventListener("hashchange",route);
-fetch("watchlist.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{items=d.items||[];if(d.updated)document.getElementById("updated").textContent="Updated "+d.updated;route()}).catch(route);
+fetch("watchlist.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{all=d.items||[];if(d.updated)document.getElementById("updated").textContent="Updated "+d.updated;route()}).catch(route);
 </script>
 </body>
 </html>

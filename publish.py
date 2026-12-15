@@ -7,7 +7,7 @@ Mirrors the Journals plugin's "Movies & Series" tab. Sources (frontmatter only, 
      Notes categorised Journal/Reflection are skipped: their titles are personal.
   3. Rotten Tomatoes watchlist notes in the same folder (source: rotten-tomatoes).
   4. Hand-made notes in the Jobs life vault's Watchlist folder. `publish: false` there hides a title.
-Published fields: title, type, platform, date, minutes, progress, episodes, status, rating (out of 10), year, take, poster URL.
+Published fields: title, type, language, platform, date, minutes, progress, episodes, status, rating (out of 10), year, take, poster URL.
 """
 import json, os, pathlib, re, subprocess, sys
 from datetime import datetime, timezone
@@ -162,7 +162,19 @@ def review(fm, stem):
         i["poster"] = p
     if (u := stamp_of(fm)):
         i["updated"] = u
+    if (l := lang_of(fm)):
+        i["language"] = l
     return i
+
+
+LANGS = ("Korean", "English", "British", "Tamil", "Malayalam", "Hindi", "Chinese")
+
+
+def lang_of(fm):
+    l = str(fm.get("language") or "").strip().title()
+    if l in LANGS:
+        return l
+    return "British" if str(fm.get("origin") or "").lower() == "british" else None
 
 
 def stamp_of(fm):
@@ -183,6 +195,8 @@ def rotten(fm, stem):
         i["poster"] = p
     if (u := stamp_of(fm)):
         i["updated"] = u
+    if (l := lang_of(fm)):
+        i["language"] = l
     return i
 
 
@@ -200,6 +214,8 @@ def manual(fm):
         i["rating"] = int(fm["rating"]) * 2
     if fm.get("take"):
         i["take"] = str(fm["take"])[:200]
+    if (l := lang_of(fm)):
+        i["language"] = l
     return i
 
 
@@ -283,7 +299,7 @@ def collect():
         top = items[keys[0]]
         for k in keys[1:]:
             o = items.pop(k)
-            for f in ("poster", "minutes", "progress", "episodes", "platform", "year", "take"):
+            for f in ("poster", "minutes", "progress", "episodes", "platform", "year", "take", "language"):
                 if f in o and f not in top:
                     top[f] = o[f]
             if o.get("date", "") > top.get("date", ""):
@@ -291,7 +307,7 @@ def collect():
     typed = {norm(i["title"]): i for i in items.values() if i["type"] != "unsorted"}
     for k, i in list(items.items()):
         if i["type"] == "unsorted" and (t := typed.get(norm(i["title"]))):
-            for f in ("poster", "minutes", "progress", "episodes", "date", "platform"):
+            for f in ("poster", "minutes", "progress", "episodes", "date", "platform", "language"):
                 if f in i and f not in t:
                     t[f] = i[f]
             del items[k]
