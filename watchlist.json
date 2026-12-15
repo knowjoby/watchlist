@@ -16,6 +16,7 @@
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
+      "language": "British",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
       "date": "2026-12-15"
     },
@@ -30,7 +31,8 @@
       "episodes": 1,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/07658548bb0fa2888f9b906f7a62c5bbaac62ca72863e9b00551f105897498a2.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:59:15.623Z"
+      "updated": "2026-11-23T17:59:15.623Z",
+      "language": "English"
     },
     {
       "title": "Final Table",
@@ -48,7 +50,9 @@
       "type": "series",
       "status": "watching",
       "platform": "Netflix",
-      "date": "2026-12-11"
+      "date": "2026-12-11",
+      "updated": "2026-11-23T00:00:00.000Z",
+      "language": "Korean"
     },
     {
       "title": "Agent Kim Reactivated",
@@ -60,7 +64,8 @@
       "progress": 55,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABe66ZfRPEinZXytBa_HzVCgjSvn5MlAVJ6p6wlnguDu0uFBIqi_H3Vfr_Hqr4x8C-nYgJGII8pO89k1gEmI0k_mGqVoXSXS7oYPZneVRlY49mQC-AUJnhPz-fQ.jpg?r=2b7",
       "rating": 10.0,
-      "updated": "2026-11-29T07:01:30.262Z"
+      "updated": "2026-11-29T07:01:30.262Z",
+      "language": "Korean"
     },
     {
       "title": "The Office [US]",
@@ -68,7 +73,8 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-10",
-      "updated": "2026-12-10T13:26:29.910Z"
+      "updated": "2026-12-10T13:26:29.910Z",
+      "language": "English"
     },
     {
       "title": "Teach You a Lesson",
@@ -76,7 +82,8 @@
       "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-10",
-      "updated": "2026-12-10T13:07:54.440Z"
+      "updated": "2026-12-10T13:07:54.440Z",
+      "language": "Korean"
     },
     {
       "title": "The WONDERfools",
@@ -88,7 +95,8 @@
       "progress": 45,
       "episodes": 1,
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABd6XpF5O6A0Nn1N6DFN1APYNhe6Q_ZWBvavB5-5E1qS8xoJMlxyOvJt31--gJ6xBAmHKivxXUh0n9x_AKWZptC7da3tWHXBAfSRafyqOwIt17HFOwzWD2DXS3Q.jpg?r=00e",
-      "updated": "2026-12-10T11:55:12.471Z"
+      "updated": "2026-12-10T11:55:12.471Z",
+      "language": "Korean"
     },
     {
       "title": "Hometown Cha-Cha-Cha",
@@ -101,7 +109,8 @@
       "episodes": 5,
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABZ9jyqu9P1GZ9vjMCT5Gb5Jf4PArluPRFczOSFwefGeHWaAaays8-Ws3iYaagfl4-aQ2gNPe-G5T6wP0A5AqgsWoAHBY_yj4dzapnk0pFUW7iv4z05nQeZKpXw.jpg?r=120",
       "rating": 9.0,
-      "updated": "2026-11-29T07:01:05.963Z"
+      "updated": "2026-11-29T07:01:05.963Z",
+      "language": "Korean"
     },
     {
       "title": "The Park Maniac",
@@ -130,7 +139,8 @@
       "platform": "Prime Video",
       "date": "2026-11-23",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/8bc4e5e601f20c32203d8e5f6350bffc8364f9209583450e5a59f553b9369aa3.jpg",
-      "updated": "2026-11-23T18:09:57.047Z"
+      "updated": "2026-11-23T18:09:57.047Z",
+      "language": "Korean"
     },
     {
       "title": "Sunshine Through the Rain",
@@ -177,7 +187,8 @@
       "progress": 93,
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABY2uvyQz0CkVQU80SnGm8oRlVI8N2-_Rm9HVb24OhK3YlZGDc3HtPIg3aYcT_4DMPWJKexhuH3EyoFqLxhmmw8Ms-aIIG8kXhGTCF6nZ_-U8a62FZXJ9I68YSQ.jpg?r=1c1",
       "rating": 10.0,
-      "updated": "2026-11-23T17:47:36.153Z"
+      "updated": "2026-11-23T17:47:36.153Z",
+      "language": "Korean"
     },
     {
       "title": "BTS THE COMEBACK LIVE | ARIRANG",
@@ -189,7 +200,8 @@
       "progress": 90,
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABW9N6RUZ8-FDGwMnbPQKrQkWSEbztwf4uD32DjydMVlbhzOS3MRLZYrh4ad70P_Bwe9HhEPJkzWmYv_8DIyT-2-Z_xRswpDo1fGBqUdJrV2WxuWNsAxNsViV2Q.jpg?r=55d",
       "rating": 10.0,
-      "updated": "2026-11-23T17:47:22.113Z"
+      "updated": "2026-11-23T17:47:22.113Z",
+      "language": "Korean"
     },
     {
       "title": "Shine on Me",
@@ -201,7 +213,8 @@
       "progress": 36,
       "episodes": 1,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSWiq9wp6kJJ0dlPEKkic5-ydWcws5VqHkmbZ_BijF1hhfAnqcR8wKIsoD2xyHUtJBe6hCTdccYePI05hTGEXakVANaqIS_1eKwnNzuDA9CdgmHpOq_fewTU0A.jpg?r=8d1",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Chinese"
     },
     {
       "title": "Head Over Heels",
@@ -213,7 +226,8 @@
       "progress": 17,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/a4de00b9ca912728d5f3a37f1c541b6cbbb36b42f370a6e1d7abaf2ccb973e60.jpg",
       "rating": 8.0,
-      "updated": "2026-11-23T17:48:08.452Z"
+      "updated": "2026-11-23T17:48:08.452Z",
+      "language": "Korean"
     },
     {
       "title": "When the Phone Rings",
@@ -224,7 +238,8 @@
       "minutes": 34,
       "progress": 52,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXRviZ3E3XS9HGuHnJphftPlARtffrZLt3fK-ADRf85b29YYU5wecYRO_IjNtpHOzavwTWBOjmKeaHwdxfQ6bPf7hBY0cXt1PigogXvVSSROZ_qjM20ULgp8kw.jpg?r=c4d",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "See You at Work Tomorrow!",
@@ -247,7 +262,8 @@
       "progress": 99,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/01785e7cb49efe7676fe487795e5434b2728c441207c2dba52fa395328816327.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:25:07.008Z"
+      "updated": "2026-11-23T17:25:07.008Z",
+      "language": "Korean"
     },
     {
       "title": "100 Days My Prince",
@@ -256,7 +272,8 @@
       "platform": "Prime Video",
       "date": "2026-11-10",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/92cab6e4a8d1eb786ec95a7752e498c0c037a1b6559f417580eb1efa6e60fe53.jpg",
-      "updated": "2026-11-23T17:48:39.685Z"
+      "updated": "2026-11-23T17:48:39.685Z",
+      "language": "Korean"
     },
     {
       "title": "Weightlifting Fairy Kim Bok Joo",
@@ -268,7 +285,8 @@
       "progress": 38,
       "episodes": 1,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABS_s1P27r3FSbur0Mlg8DVP5m5sFV2c-C0TKrIcZAl18cLue22BJ4SZV9oMeiVIg82Tm7RBG9-Z4hKoiX9BmG1X2_-5pKw68fFLPlMtMZMoCRbn1AxKjcVJchw.jpg?r=a5e",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "The Mongoose",
@@ -291,7 +309,8 @@
       "progress": 80,
       "episodes": 2,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdX6_Q0KY4CgLNgGhHYJayfewqUVRGrMvWOSDULEyGQ_TqVKQ2HgOWiE5FgTj8y0mY2i9CD0xVbCd_eyAlweguBsqkHGD06AFndmE6P0j6-8FQkFElAbTv7WJg.jpg?r=047",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Chinese"
     },
     {
       "title": "Nevertheless,",
@@ -302,7 +321,8 @@
       "minutes": 21,
       "progress": 42,
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSWd8tl1GBXLxJQE4mG25vty0f3nzNSlvCzR45XxoAXkrvev73QCTTMbRTYuY075gf0CzIs0nduMO1zTvUg6p5EPQW80y-tZs6hDoB4iu9HFd3Dhl-OaCK91YA.jpg?r=714",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "Another Miss Oh - Season 1",
@@ -313,7 +333,8 @@
       "minutes": 8,
       "progress": 12,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/00d940807d6b9a34e21f2ff8dd348d9abb7e5dd53c20a83492762c93f8040ef6.jpg",
-      "updated": "2026-11-23T18:09:57.047Z"
+      "updated": "2026-11-23T18:09:57.047Z",
+      "language": "Korean"
     },
     {
       "title": "Reply 1988 - Season 1",
@@ -326,7 +347,8 @@
       "episodes": 1,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/a1339dcadd45b5f281b72565a471d4602f203ec9fe4f7d231715eed95da6a716.jpg",
       "rating": 9.0,
-      "updated": "2026-11-23T17:25:40.506Z"
+      "updated": "2026-11-23T17:25:40.506Z",
+      "language": "Korean"
     },
     {
       "title": "Superstore",
@@ -338,7 +360,8 @@
       "progress": 0,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXz45GCo5fAQhzkM5wsIoKy0rzn4vNx8bje06ip5697dz_djSBtH24dXDlOCPhgn6G_2ZmG2PKNtUsqNamGZitJ0FeGNCeRcHa3FyYLPcoq2Ma9XL4CLkNOWZw.jpg?r=de5",
       "rating": 10.0,
-      "updated": "2026-11-23T17:25:48.699Z"
+      "updated": "2026-11-23T17:25:48.699Z",
+      "language": "English"
     },
     {
       "title": "Descendants of the Sun",
@@ -350,7 +373,8 @@
       "progress": 79,
       "episodes": 4,
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABYFpZGV4ukze7IzlkqTxTF4blZhaCTZy3t2DdlSQB6IQh5xzS-rZjvgak56cjM8CaWWrVfQyW2TdvmzxSP2wjORINrQOiPu-JUAmdSB4-RqQp3XA55f7hm1bXg.jpg?r=ad7",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "Dynamite Kiss",
@@ -362,7 +386,8 @@
       "progress": 85,
       "episodes": 8,
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWebZxRukWfs7Ag18GyWotOjyvZSAw24wrM8kCNOy9nqR_2JWm50bSnoNYow5QCLu0OeUgyjd1FXLhR_17wdouNcaaohjtBgV8kg0EccgsSWspMrFR4QUO9Maw.jpg?r=a69",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "The Legend of Kitchen Soldier",
@@ -374,7 +399,8 @@
       "progress": 96,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/0b0297a9b85e26f16acaf200cd3e7efc3b36b9eef78d898ea12d13d03043d8b1.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:26:01.132Z"
+      "updated": "2026-11-23T17:26:01.132Z",
+      "language": "Korean"
     },
     {
       "title": "Twenty Five Twenty One",
@@ -386,7 +412,8 @@
       "progress": 56,
       "episodes": 3,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABUa08z1AcWfFGVlXdpmRGO3E5VYlaUd0sP-Ds11o9IJC1LpNMl6tAp_a3oUNH2MhFlWwskbQkOhNI9VqOSZtY7QsBogjVPW95Y1MppHaFjjOUtFYMJR316Dqbg.jpg?r=82c",
-      "updated": "2026-11-23T18:08:01.427Z"
+      "updated": "2026-11-23T18:08:01.427Z",
+      "language": "Korean"
     },
     {
       "title": "Elsbeth",
@@ -396,7 +423,8 @@
       "date": "2026-10-31",
       "minutes": 2,
       "progress": 43,
-      "updated": "2026-11-23T18:09:57.047Z"
+      "updated": "2026-11-23T18:09:57.047Z",
+      "language": "English"
     },
     {
       "title": "Crash Landing on You",
@@ -405,7 +433,8 @@
       "platform": "Netflix",
       "date": "2026-10-31",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABb7vrw2J6O_YfQDbOpPwqledz8sdothn3leW96_yt6buwsSXT9x4EdPWT407IWEo-zZEBzL6ZSKEkd9nabpYqTkIScW0rZnHrN69L2o43RHjzNCpvi_wEzeJkg.jpg?r=cbd",
-      "updated": "2026-11-23T17:26:12.232Z"
+      "updated": "2026-11-23T17:26:12.232Z",
+      "language": "Korean"
     },
     {
       "title": "Mouse - Season 1",
@@ -415,7 +444,8 @@
       "date": "2026-10-26",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/45964e3cfcee8da2af1d1a03700131d13d543bcad599fe6c68e0a0411b1f207c.jpg",
       "rating": 8.0,
-      "updated": "2026-11-23T17:26:21.515Z"
+      "updated": "2026-11-23T17:26:21.515Z",
+      "language": "Korean"
     },
     {
       "title": "Marry My Husband - Season 1",
@@ -424,7 +454,8 @@
       "platform": "Prime Video",
       "date": "2026-10-26",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/2fad52243a84d1e717a32ae82810913f741a9495f1f39c8f491544434f212f56.jpg",
-      "updated": "2026-11-23T17:26:15.593Z"
+      "updated": "2026-11-23T17:26:15.593Z",
+      "language": "Korean"
     },
     {
       "title": "The Vineyard - Series 1",
@@ -442,7 +473,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/067629e9b25a30206dfa145b8de960e8bbf8660a78fd23cdc05532654059b74b.jpg",
-      "updated": "2026-11-23T17:26:51.229Z"
+      "updated": "2026-11-23T17:26:51.229Z",
+      "language": "English"
     },
     {
       "title": "Royal Pains",
@@ -451,7 +483,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/04a398f062cb0be53b859a89003f8100090bfac7afb6e74da6b7c876680886b3.jpg",
-      "updated": "2026-11-23T17:59:15.623Z"
+      "updated": "2026-11-23T17:59:15.623Z",
+      "language": "English"
     },
     {
       "title": "Neagley - Season 1",
@@ -460,7 +493,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/cf8571eb4966570ab82a526bdc456c7478bf1a6305db0ddceb4951e0d2a8e3cd.jpg",
-      "updated": "2026-11-23T17:27:02.857Z"
+      "updated": "2026-11-23T17:27:02.857Z",
+      "language": "English"
     },
     {
       "title": "Matlock Season 1",
@@ -469,7 +503,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/dfafe52f98ae414b1139d9f0ae5db75532bb043dc2324e69cbfb575a488a8eac.jpg",
-      "updated": "2026-11-23T17:26:44.797Z"
+      "updated": "2026-11-23T17:26:44.797Z",
+      "language": "English"
     },
     {
       "title": "Man In The High Castle - Season 1",
@@ -478,7 +513,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/76f40013bc3f17df187402b82117bb72bcee0eeeb0403c9f06bd4db1984543de.jpg",
-      "updated": "2026-11-23T17:26:41.157Z"
+      "updated": "2026-11-23T17:26:41.157Z",
+      "language": "English"
     },
     {
       "title": "From Season 4",
@@ -487,7 +523,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/8acfe2c26541e4d852e7a82925e391181458de6b9314bf9da0a8cf63b08375af.jpg",
-      "updated": "2026-11-23T17:26:30.438Z"
+      "updated": "2026-11-23T17:26:30.438Z",
+      "language": "English"
     },
     {
       "title": "Friends Sex and Games - Season 1",
@@ -505,7 +542,8 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d52e3dc7ec98d1bc9c8235e7c511b355615b000c7b8c1a4839b516d6556576ec.jpg",
-      "updated": "2026-11-23T17:26:24.950Z"
+      "updated": "2026-11-23T17:26:24.950Z",
+      "language": "English"
     },
     {
       "title": "The West Wing - Season 1",
@@ -514,7 +552,8 @@
       "platform": "Prime Video",
       "date": "2026-10-23",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/288cf52f41022c158673bcf4802c71e84ab9bfb0d779d7a5e5c8f29984066c36.jpg",
-      "updated": "2026-11-23T17:27:05.989Z"
+      "updated": "2026-11-23T17:27:05.989Z",
+      "language": "English"
     },
     {
       "title": "Yeh Hai Mohabbatein",
@@ -522,7 +561,8 @@
       "status": "dropped",
       "platform": "JioHotstar",
       "date": "2026-10-20",
-      "updated": "2026-11-23T17:27:30.617Z"
+      "updated": "2026-11-23T17:27:30.617Z",
+      "language": "Hindi"
     },
     {
       "title": "Wayne",
@@ -531,7 +571,8 @@
       "platform": "Prime Video",
       "date": "2026-10-20",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/70cfd8ccb589268cabdb353af8ff6b70b67fa534c1adc76c9313f95bbd3b1fa6.jpg",
-      "updated": "2026-11-23T17:27:33.766Z"
+      "updated": "2026-11-23T17:27:33.766Z",
+      "language": "English"
     },
     {
       "title": "VisionQuest",
@@ -560,7 +601,8 @@
       "date": "2026-10-20",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/421fcd7b325f5f1422be7919ca3e7cb6f48a1217d55e0a3395a2bc4d8bebd052.jpg",
       "rating": 9.0,
-      "updated": "2026-11-23T17:27:26.377Z"
+      "updated": "2026-11-23T17:27:26.377Z",
+      "language": "English"
     },
     {
       "title": "Made with Love",
@@ -577,7 +619,8 @@
       "status": "watched",
       "platform": "JioHotstar",
       "date": "2026-10-20",
-      "updated": "2026-11-23T17:27:16.593Z"
+      "updated": "2026-11-23T17:27:16.593Z",
+      "language": "English"
     },
     {
       "title": "Heartbreak Motel",
@@ -640,7 +683,8 @@
       "platform": "Netflix",
       "date": "2026-10-19",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWFQJksVg-caCfdYpV02I5WE4hpLTPzvwhV9wc-NMoeSqyfdzPZMDDZy9zZm-crqA6mtJ0UuT0JF7FtqevalITGyVD-rr5XYlYL5-AaQfpFILIdgtVUfy2bfVg.jpg?r=a20",
-      "updated": "2026-11-23T17:28:14.161Z"
+      "updated": "2026-11-23T17:28:14.161Z",
+      "language": "Chinese"
     },
     {
       "title": "Time - Season 1",
@@ -649,7 +693,8 @@
       "platform": "Prime Video",
       "date": "2026-10-18",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/ee20845399f9ddd0d2e950c91a4a5c174a48ce1311b0ca13e7eb7e490b07f965.jpg",
-      "updated": "2026-11-23T17:28:36.758Z"
+      "updated": "2026-11-23T17:28:36.758Z",
+      "language": "British"
     },
     {
       "title": "Paul- Season 1",
@@ -685,16 +730,18 @@
       "date": "2026-10-17",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/0627f6d742759bf51af05a2657fdfe5b6ef72a905e036b7b321da601b7670371.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:28:55.936Z"
+      "updated": "2026-11-23T17:28:55.936Z",
+      "language": "English"
     },
     {
       "title": "Disclosure Day",
       "type": "movie",
       "status": "watched",
-      "platform": "JioHotstar",
+      "platform": "Hotstar",
       "date": "2026-10-17",
       "rating": 5.0,
-      "updated": "2026-11-23T17:28:43.993Z"
+      "updated": "2026-11-23T17:28:43.993Z",
+      "language": "English"
     },
     {
       "title": "The Night Agent",
@@ -704,7 +751,8 @@
       "date": "2026-10-16",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABaiK7DfS5MTdFGEa9IiXKl6IOQATekfsUqA9g_jfyLVTr_uT-AmpOkCwxrr-nbxatm91wRbSwwn0QCQ-iEOHIvk7EK30ShTsASOITWvTvknDGSBdwtuYw2ayqw.jpg?r=78b",
       "rating": 10.0,
-      "updated": "2026-11-23T17:29:24.003Z"
+      "updated": "2026-11-23T17:29:24.003Z",
+      "language": "English"
     },
     {
       "title": "The Beast in Me",
@@ -713,7 +761,8 @@
       "platform": "Netflix",
       "date": "2026-10-16",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcvgAkeRUf3LmQAMcTbGh9mujdqDPmL0ehhWXFh7F5UiEdj5pMEL6Ap0JMvKFQGF56IT9xtsIqwZiRUZREDlqnzDn99hxt7jOBqBG2T3J1pXg3u3gu0PSeJQ2Q.jpg?r=5af",
-      "updated": "2026-11-23T17:29:17.437Z"
+      "updated": "2026-11-23T17:29:17.437Z",
+      "language": "English"
     },
     {
       "title": "How To Get To Heaven From Belfast",
@@ -722,7 +771,8 @@
       "platform": "Netflix",
       "date": "2026-10-16",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdTWIV4G42W4gKwOf_bhr-HbWpz9msu90TWPQxGeIuJDsfSmV7TWRFOHP2qbkz72qxTjDnKTNrRSmEoHeVYdViuzE5Eetk7QjzL14TUlhE8d7gyUBdjntN171w.jpg?r=071",
-      "updated": "2026-11-23T17:29:10.829Z"
+      "updated": "2026-11-23T17:29:10.829Z",
+      "language": "British"
     },
     {
       "title": "Carrie - Season 1",
@@ -732,7 +782,8 @@
       "date": "2026-10-16",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/40e274a42079222c662efded33193ca4baef6c6427e47d67b3c88d4b187a00ab.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:29:08.565Z"
+      "updated": "2026-11-23T17:29:08.565Z",
+      "language": "English"
     },
     {
       "title": "Animals",
@@ -748,67 +799,64 @@
       "title": "Yes Minister",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Wallander",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Unforgotten",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "The Split",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "The Night Manager",
       "type": "series",
       "status": "want",
-      "platform": "Prime Video"
-    },
-    {
-      "title": "Spartacus: House of Ashur",
-      "type": "series",
-      "status": "logged",
-      "platform": "Prime Video"
+      "platform": "Prime Video",
+      "language": "British"
     },
     {
       "title": "Planet Earth III",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
-    },
-    {
-      "title": "My Demon",
-      "type": "series",
-      "status": "logged",
-      "platform": "Netflix"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Luther",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Jailer2",
       "type": "movie",
       "status": "watched",
-      "updated": "2026-11-23T17:28:47.870Z"
+      "updated": "2026-11-23T17:28:47.870Z",
+      "language": "Tamil"
     },
     {
       "title": "Happy Valley",
       "type": "series",
       "status": "want",
-      "platform": "Prime Video"
+      "platform": "Prime Video",
+      "language": "British"
     },
     {
       "title": "Green Laterns - Series",
@@ -822,7 +870,8 @@
       "title": "Ghosts",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Episode 8",
@@ -833,46 +882,46 @@
       "updated": "2026-12-10T15:02:56.405Z"
     },
     {
-      "title": "Doona!",
-      "type": "series",
-      "status": "logged",
-      "platform": "Netflix"
-    },
-    {
       "title": "Doctor Foster",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Death in Paradise",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Coupling",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Bodyguard",
       "type": "series",
       "status": "want",
-      "platform": "Prime Video"
+      "platform": "Prime Video",
+      "language": "British"
     },
     {
       "title": "Blue Lights",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     },
     {
       "title": "Blackadder",
       "type": "series",
       "status": "want",
-      "platform": "BBC Player"
+      "platform": "BBC Player",
+      "language": "British"
     }
   ]
 }
