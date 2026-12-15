@@ -88,7 +88,7 @@ const card0=i=>`<li class="card st-${i.status}"><div class="pwrap">
 ${i.poster?`<img class="poster" loading="lazy" referrerpolicy="no-referrer" src="${esc(i.poster)}" alt="" onerror="this.outerHTML='<div class=&quot;poster noposter&quot;>🎬</div>'">`:`<div class="poster noposter">🎬</div>`}${i.rating?`<span class="score" aria-label="Rated ${i.rating} out of 10">★ ${i.rating}<small>/10</small></span>`:""}</div>
 <p class="kicker">${kind[i.type]||"Title"}${i.platform?" · "+esc(i.platform):""}${i.year?" · "+i.year:""}</p>
 <h2>${esc(i.title)}</h2>
-${i.take?`<p>${esc(i.take)}</p>`:""}
+${i.take||i.why?`<p>${esc(i.take||i.why)}</p>`:""}
 ${i.date||i.minutes?`<p class="stat">${[i.date,i.minutes?"▶ "+hm(i.minutes)+" played":"",i.progress!=null?i.progress+"% through":"",i.episodes?i.episodes+" ep"+(i.episodes>1?"s":"")+" finished":""].filter(Boolean).join(" · ")}</p>`:""}
 ${i.progress!=null?`<div class="bar" aria-hidden="true"><span style="width:${i.progress}%"></span></div>`:""}
 ${hold[i.status]?`<div class="meta"><span class="tag">${hold[i.status]}</span></div>`:""}
@@ -108,7 +108,10 @@ function render(){
   const types=[["all","All"],["movie","Movies"],["series","Series"]].filter(([k])=>k==="all"||inTab.some(i=>i.type===k));
   document.getElementById("filters").innerHTML=types.map(([k,l])=>chip("t:"+k,l,type===k)).join("")+(plats.length>1?`<span class="sep"></span>`+plats.map(p=>chip("p:"+p,p,plat===p)).join(""):"");
   const shown=inTab.filter(i=>(type==="all"||i.type===type)&&(!plat||i.platform===plat)).sort(sorter(T[0]));
-  document.getElementById("grid").innerHTML=shown.map(card).join("");
+  const picks=lang==="british"&&T[0]==="want"&&shown.some(i=>i.pick);
+  document.getElementById("grid").innerHTML=picks?"":shown.map(card).join("");
+  if(picks){const order=["Should watch","Good to watch",""];const byT=(a,b)=>a.title.localeCompare(b.title);document.getElementById("grid").outerHTML='<div id="grid">'+order.map(g=>{const r=shown.filter(i=>(i.pick||"")===g).sort(byT);return r.length?`<h3 class="more">${g||"Other British"} <span>${r.length}</span></h3><ul class="grid">${r.map(card).join("")}</ul>`:""}).join("")+'</div>'}
+  else if(document.getElementById("grid").tagName!=="UL"){document.getElementById("grid").outerHTML='<ul class="grid" id="grid">'+shown.map(card).join("")+'</ul>'}
   document.getElementById("count").textContent=`${shown.length} title${shown.length===1?"":"s"}`;
   document.getElementById("empty").hidden=shown.length>0;
   let more="";

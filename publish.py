@@ -7,7 +7,7 @@ Mirrors the Journals plugin's "Movies & Series" tab. Sources (frontmatter only, 
      Notes categorised Journal/Reflection are skipped: their titles are personal.
   3. Rotten Tomatoes watchlist notes in the same folder (source: rotten-tomatoes).
   4. Hand-made notes in the Jobs life vault's Watchlist folder. `publish: false` there hides a title.
-Published fields: title, type, language, platform, date, minutes, progress, episodes, status, rating (out of 10), year, take, poster URL.
+Published fields: title, type, language, pick, why, platform, date, minutes, progress, episodes, status, rating (out of 10), year, take, poster URL.
 """
 import json, os, pathlib, re, subprocess, sys
 from datetime import datetime, timezone
@@ -164,6 +164,10 @@ def review(fm, stem):
         i["updated"] = u
     if (l := lang_of(fm)):
         i["language"] = l
+    if str(fm.get("pick") or "") in ("Should watch", "Good to watch"):
+        i["pick"] = fm["pick"]
+        if fm.get("why"):
+            i["why"] = str(fm["why"])[:160]
     return i
 
 
@@ -299,7 +303,7 @@ def collect():
         top = items[keys[0]]
         for k in keys[1:]:
             o = items.pop(k)
-            for f in ("poster", "minutes", "progress", "episodes", "platform", "year", "take", "language"):
+            for f in ("poster", "minutes", "progress", "episodes", "platform", "year", "take", "language", "pick", "why"):
                 if f in o and f not in top:
                     top[f] = o[f]
             if o.get("date", "") > top.get("date", ""):
