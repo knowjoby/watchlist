@@ -17,6 +17,8 @@
       "status": "want",
       "platform": "BBC Player",
       "language": "British",
+      "pick": "Good to watch",
+      "why": "Cosy spin-off of Death in Paradise",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
       "date": "2026-12-15"
     },
@@ -800,49 +802,63 @@
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Classic political satire — you started The West Wing"
     },
     {
       "title": "Wallander",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Moody Kenneth Branagh detective"
     },
     {
       "title": "Unforgotten",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Cold-case crime with real twists, like Catch the Ghost"
     },
     {
       "title": "The Split",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Divorce-lawyer family drama"
     },
     {
       "title": "The Night Manager",
       "type": "series",
       "status": "want",
       "platform": "Prime Video",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Slick spy thriller, like The Terminal List"
     },
     {
       "title": "Planet Earth III",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Attenborough nature doc"
     },
     {
       "title": "Luther",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Serial-killer cases — for the Dexter fan"
     },
     {
       "title": "Jailer2",
@@ -856,7 +872,9 @@
       "type": "series",
       "status": "want",
       "platform": "Prime Video",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Dark Yorkshire crime, 3 short seasons — fits your Mouse/Night Agent streak"
     },
     {
       "title": "Green Laterns - Series",
@@ -871,7 +889,9 @@
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Warm ensemble comedy — Superstore energy"
     },
     {
       "title": "Episode 8",
@@ -886,42 +906,56 @@
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Short twisty betrayal thriller"
     },
     {
       "title": "Death in Paradise",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Light island whodunits, easy episodes"
     },
     {
       "title": "Coupling",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "British Friends-style romcom"
     },
     {
       "title": "Bodyguard",
       "type": "series",
-      "status": "want",
+      "status": "watched",
       "platform": "Prime Video",
-      "language": "British"
+      "rating": 10.0,
+      "updated": "2026-12-15T16:10:24.403Z",
+      "language": "British",
+      "pick": "Should watch",
+      "why": "6 tense episodes — closest to The Night Agent"
     },
     {
       "title": "Blue Lights",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Should watch",
+      "why": "Belfast cop drama — you started How To Get To Heaven From Belfast"
     },
     {
       "title": "Blackadder",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "language": "British"
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Classic British comedy"
     }
   ]
 }
