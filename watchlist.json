@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "title": "Love in Disguise",
+      "type": "unsorted",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-15",
+      "minutes": 2,
+      "progress": 5,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
+    },
     {
       "title": "Dexter: Resurrection, Season 1",
       "type": "series",
@@ -13,16 +23,6 @@
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/07658548bb0fa2888f9b906f7a62c5bbaac62ca72863e9b00551f105897498a2.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:59:15.623Z"
-    },
-    {
-      "title": "Love in Disguise",
-      "type": "unsorted",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-13",
-      "minutes": 2,
-      "progress": 5,
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
     },
     {
       "title": "Final Table",
