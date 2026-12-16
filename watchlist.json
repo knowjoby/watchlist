@@ -12,6 +12,30 @@
       "language": "British"
     },
     {
+      "title": "The Chelsea Detective S03",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Chelsea Detective S01",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2026-12-16",
+      "minutes": 0,
+      "progress": 1
+    },
+    {
+      "title": "Mrs Brown's Boys",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2026-12-16",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/887d724feb409e8dd54d205ddb723e71fe77e4871cde5dce156e030e024c8e32.jpg"
+    },
+    {
       "title": "Ghosts",
       "type": "series",
       "status": "want",
@@ -21,7 +45,7 @@
       "pick": "Should watch",
       "why": "Warm ensemble comedy — Superstore energy",
       "minutes": 16,
-      "progress": 63,
+      "progress": 64,
       "date": "2026-12-16"
     },
     {
