@@ -7,8 +7,8 @@
       "status": "watching",
       "platform": "BBC Player",
       "date": "2026-12-17",
-      "minutes": 42,
-      "progress": 67,
+      "minutes": 44,
+      "progress": 54,
       "episodes": 1,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/c524cc03b783338ebc0b1e4f026a64536f5924a804bedce5180733880bd07cce.jpg",
       "updated": "2026-12-17T04:44:43.633Z",
@@ -73,10 +73,10 @@
       "status": "watched",
       "platform": "BBC Player",
       "date": "2026-12-16",
-      "minutes": 92,
-      "progress": 82,
-      "episodes": 1,
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/efd3300c54ad03124621ca7147924e75dc65dc7f2f14a1506e4fab8213837df8.jpg",
+      "minutes": 157,
+      "progress": 88,
+      "episodes": 2,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/7ca8bc8842e8a6ae1ecd2a2038ac77ea62cd009c28cacbcc6b7732cf643ab9b0.jpg",
       "updated": "2026-12-16T14:05:43.317Z",
       "language": "British",
       "pick": "Should watch",
@@ -91,15 +91,6 @@
       "minutes": 4,
       "progress": 25,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
-    },
-    {
-      "title": "Doctor Foster S01",
-      "type": "unsorted",
-      "status": "logged",
-      "platform": "Prime Video",
-      "date": "2026-12-15",
-      "minutes": 65,
-      "progress": 99
     },
     {
       "title": "Beyond Paradise",
@@ -785,6 +776,7 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-18",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/3ea845d38c61d74c1a2ae993ef61750f912fd5876ddaa4a28d256d5882ca28e3.jpg",
       "updated": "2026-11-23T17:28:32.590Z"
     },
     {
