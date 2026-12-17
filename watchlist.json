@@ -6,44 +6,39 @@
       "type": "series",
       "status": "watching",
       "platform": "BBC Player",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f441adfd14c9275a3a6cdbe02829be53d3ffc3d0a417d18d80d5938015745c02.jpg",
+      "date": "2026-12-17",
+      "minutes": 40,
+      "progress": 67,
+      "episodes": 1,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c524cc03b783338ebc0b1e4f026a64536f5924a804bedce5180733880bd07cce.jpg",
       "updated": "2026-12-17T04:44:43.633Z",
       "language": "British",
       "pick": "Should watch",
-      "why": "Cold-case crime with real twists, like Catch the Ghost",
-      "minutes": 37,
-      "progress": 67,
-      "date": "2026-12-17"
+      "why": "Cold-case crime with real twists, like Catch the Ghost"
     },
     {
-      "title": "Time - Season 1",
+      "title": "Time",
       "type": "series",
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-16",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/ee20845399f9ddd0d2e950c91a4a5c174a48ce1311b0ca13e7eb7e490b07f965.jpg",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/93ab27f100618f18c930ea6936f175b8d89a1ad7e0a669a20a2c7533542aa00a.jpg",
       "updated": "2026-11-23T17:28:36.758Z",
       "language": "British"
     },
     {
-      "title": "The Chelsea Detective S03",
-      "type": "unsorted",
-      "status": "logged",
-      "platform": "Prime Video",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "The Chelsea Detective S01",
-      "type": "unsorted",
+      "title": "The Chelsea Detective",
+      "type": "series",
       "status": "logged",
       "platform": "Prime Video",
       "date": "2026-12-16",
       "minutes": 0,
-      "progress": 1
+      "progress": 1,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c4e1990c791f1f301893122658347a48b6e96a77aad64fa9ba8f3127f2861766.jpg"
     },
     {
       "title": "Mrs Brown's Boys",
-      "type": "unsorted",
+      "type": "series",
       "status": "logged",
       "platform": "Prime Video",
       "date": "2026-12-16",
@@ -54,14 +49,14 @@
       "type": "series",
       "status": "paused",
       "platform": "BBC Player",
+      "date": "2026-12-16",
+      "minutes": 16,
+      "progress": 64,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/c9292dd86cb36c04d02b247d6ad0587480d2376f27071db00879bc97f840168a.jpg",
       "updated": "2026-12-16T16:29:29.439Z",
       "language": "British",
       "pick": "Should watch",
-      "why": "Warm ensemble comedy — Superstore energy",
-      "minutes": 16,
-      "progress": 64,
-      "date": "2026-12-16"
+      "why": "Warm ensemble comedy — Superstore energy"
     },
     {
       "title": "Doctor Foster S02",
@@ -77,18 +72,19 @@
       "type": "series",
       "status": "watched",
       "platform": "BBC Player",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/7ca8bc8842e8a6ae1ecd2a2038ac77ea62cd009c28cacbcc6b7732cf643ab9b0.jpg",
+      "date": "2026-12-16",
+      "minutes": 92,
+      "progress": 82,
+      "episodes": 1,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/efd3300c54ad03124621ca7147924e75dc65dc7f2f14a1506e4fab8213837df8.jpg",
       "updated": "2026-12-16T14:05:43.317Z",
       "language": "British",
       "pick": "Should watch",
-      "why": "Short twisty betrayal thriller",
-      "minutes": 157,
-      "progress": 88,
-      "date": "2026-12-16"
+      "why": "Short twisty betrayal thriller"
     },
     {
       "title": "Love in Disguise",
-      "type": "unsorted",
+      "type": "series",
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-15",
@@ -97,15 +93,24 @@
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
     },
     {
+      "title": "Doctor Foster S01",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2026-12-15",
+      "minutes": 65,
+      "progress": 99
+    },
+    {
       "title": "Beyond Paradise",
       "type": "series",
       "status": "want",
       "platform": "BBC Player",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/5f8347a0c4019d0f0b872eb54c5902dd3ad349bd7a24c7427dcfcffc862b8b29.jpg",
+      "date": "2026-12-15",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
       "language": "British",
       "pick": "Good to watch",
-      "why": "Cosy spin-off of Death in Paradise",
-      "date": "2026-12-15"
+      "why": "Cosy spin-off of Death in Paradise"
     },
     {
       "title": "Dexter: Resurrection, Season 1",
@@ -113,13 +118,13 @@
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-14",
-      "minutes": 85,
-      "progress": 95,
-      "episodes": 1,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/07658548bb0fa2888f9b906f7a62c5bbaac62ca72863e9b00551f105897498a2.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:59:15.623Z",
-      "language": "English"
+      "language": "English",
+      "minutes": 85,
+      "progress": 95,
+      "episodes": 1
     },
     {
       "title": "Final Table",
@@ -255,14 +260,13 @@
     },
     {
       "title": "Madden",
-      "type": "series",
-      "status": "paused",
+      "type": "movie",
+      "status": "logged",
       "platform": "Prime Video",
       "date": "2026-11-21",
       "minutes": 8,
       "progress": 8,
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/63a3a155019e4de8d92e7a2ca03ffba854bc66a4b3f7193f463c643ed9d17eca.jpg",
-      "updated": "2026-11-23T17:24:01.069Z"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/63a3a155019e4de8d92e7a2ca03ffba854bc66a4b3f7193f463c643ed9d17eca.jpg"
     },
     {
       "title": "BTS: THE RETURN",
@@ -347,6 +351,7 @@
       "date": "2026-11-10",
       "minutes": 272,
       "progress": 99,
+      "episodes": 5,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/01785e7cb49efe7676fe487795e5434b2728c441207c2dba52fa395328816327.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:25:07.008Z",
@@ -484,6 +489,7 @@
       "date": "2026-11-01",
       "minutes": 191,
       "progress": 96,
+      "episodes": 2,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/0b0297a9b85e26f16acaf200cd3e7efc3b36b9eef78d898ea12d13d03043d8b1.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:26:01.132Z",
@@ -589,7 +595,7 @@
       "status": "dropped",
       "platform": "Prime Video",
       "date": "2026-10-24",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/dfafe52f98ae414b1139d9f0ae5db75532bb043dc2324e69cbfb575a488a8eac.jpg",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/5c64c3c4a05d488c303c7f1407643286d11c63866bf7005ac084e7e9016462c8.jpg",
       "updated": "2026-11-23T17:26:44.797Z",
       "language": "English"
     },
@@ -779,13 +785,12 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-18",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/3ea845d38c61d74c1a2ae993ef61750f912fd5876ddaa4a28d256d5882ca28e3.jpg",
       "updated": "2026-11-23T17:28:32.590Z"
     },
     {
       "title": "Masterplan",
-      "type": "unsorted",
-      "status": "paused",
+      "type": "movie",
+      "status": "logged",
       "platform": "Prime Video",
       "date": "2026-10-18",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/6d0d1f4836544a45337d07a91ac2249fa69c3f2bcca9f24b8bf0664b022b5ada.png"
@@ -921,6 +926,13 @@
       "language": "British",
       "pick": "Good to watch",
       "why": "Attenborough nature doc"
+    },
+    {
+      "title": "Madden",
+      "type": "series",
+      "status": "paused",
+      "platform": "Prime Video",
+      "updated": "2026-11-23T17:24:01.069Z"
     },
     {
       "title": "Luther",
