@@ -25,6 +25,19 @@
       "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeNxvgaGmw_CEQTAqAboq_CaHWSmWb8zlvlq_HqWBesBvkH_7_c_4q6R0EV5k-w1p6bEBVR2kHPGPjNPnKEbC65NcEKz-C5qs7-w5TWcvOFTIaTs5558aek8EA.jpg?r=aad"
     },
     {
+      "title": "Beyond Paradise",
+      "type": "series",
+      "status": "want",
+      "platform": "BBC Player",
+      "date": "2026-12-17",
+      "minutes": 3,
+      "progress": 6,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Cosy spin-off of Death in Paradise"
+    },
+    {
       "title": "Time",
       "type": "series",
       "status": "paused",
@@ -90,17 +103,6 @@
       "minutes": 4,
       "progress": 25,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
-    },
-    {
-      "title": "Beyond Paradise",
-      "type": "series",
-      "status": "want",
-      "platform": "BBC Player",
-      "date": "2026-12-15",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
-      "language": "British",
-      "pick": "Good to watch",
-      "why": "Cosy spin-off of Death in Paradise"
     },
     {
       "title": "Dexter: Resurrection, Season 1",
