@@ -13,48 +13,51 @@
     {
       "title": "The Trauma Code: Heroes on Call",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-19",
-      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeNxvgaGmw_CEQTAqAboq_CaHWSmWb8zlvlq_HqWBesBvkH_7_c_4q6R0EV5k-w1p6bEBVR2kHPGPjNPnKEbC65NcEKz-C5qs7-w5TWcvOFTIaTs5558aek8EA.jpg?r=aad"
+      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeNxvgaGmw_CEQTAqAboq_CaHWSmWb8zlvlq_HqWBesBvkH_7_c_4q6R0EV5k-w1p6bEBVR2kHPGPjNPnKEbC65NcEKz-C5qs7-w5TWcvOFTIaTs5558aek8EA.jpg?r=aad",
+      "updated": "2026-12-20T12:18:13.684Z"
     },
     {
       "title": "The Meg",
       "type": "unsorted",
-      "status": "watching",
+      "status": "watched",
       "platform": "Prime Video",
       "date": "2026-12-19"
     },
     {
       "title": "Meg 2: The Trench Extended Preview",
       "type": "unsorted",
-      "status": "watching",
+      "status": "watched",
       "platform": "Prime Video",
       "date": "2026-12-19"
     },
     {
       "title": "Love in Disguise",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-19",
       "minutes": 4,
       "progress": 25,
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png",
+      "updated": "2026-12-20T12:17:36.210Z"
     },
     {
       "title": "Dylan Llewellyn",
       "type": "unsorted",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-19"
     },
     {
       "title": "Buying London",
       "type": "series",
-      "status": "watching",
+      "status": "dropped",
       "platform": "Netflix",
-      "date": "2026-12-19"
+      "date": "2026-12-19",
+      "updated": "2026-12-20T12:17:43.655Z"
     },
     {
       "title": "appropriate for age 7 and above",
