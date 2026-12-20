@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "title": "Teach You a Lesson",
+      "type": "series",
+      "status": "watching",
+      "platform": "Netflix",
+      "date": "2026-12-20",
+      "updated": "2026-12-10T13:07:54.440Z",
+      "language": "Korean"
+    },
     {
       "title": "The Trauma Code: Heroes on Call",
       "type": "series",
@@ -15,15 +24,6 @@
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-19"
-    },
-    {
-      "title": "Teach You a Lesson",
-      "type": "series",
-      "status": "watching",
-      "platform": "Netflix",
-      "date": "2026-12-19",
-      "updated": "2026-12-10T13:07:54.440Z",
-      "language": "Korean"
     },
     {
       "title": "Meg 2: The Trench Extended Preview",
