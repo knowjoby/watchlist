@@ -29,6 +29,20 @@
       "date": "2026-12-21"
     },
     {
+      "title": "Beyond Paradise",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-21",
+      "minutes": 119,
+      "progress": 44,
+      "episodes": 1,
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
+      "language": "British",
+      "pick": "Good to watch",
+      "why": "Cosy spin-off of Death in Paradise"
+    },
+    {
       "title": "Iron Man",
       "type": "movie",
       "status": "logged",
@@ -92,20 +106,6 @@
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-19"
-    },
-    {
-      "title": "Beyond Paradise",
-      "type": "series",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-18",
-      "minutes": 116,
-      "progress": 61,
-      "episodes": 1,
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
-      "language": "British",
-      "pick": "Good to watch",
-      "why": "Cosy spin-off of Death in Paradise"
     },
     {
       "title": "Unforgotten",
