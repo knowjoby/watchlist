@@ -19,6 +19,15 @@
       "type": "series",
       "status": "watching",
       "platform": "Netflix",
+      "date": "2026-12-21",
+      "minutes": 2,
+      "progress": 18
+    },
+    {
+      "title": "Netflix title 82706180",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Netflix",
       "date": "2026-12-21"
     },
     {
