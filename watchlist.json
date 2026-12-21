@@ -20,8 +20,8 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-21",
-      "minutes": 23,
-      "progress": 82
+      "minutes": 26,
+      "progress": 90
     },
     {
       "title": "Netflix title 82706180",
@@ -50,6 +50,13 @@
       "language": "British",
       "pick": "Good to watch",
       "why": "Cosy spin-off of Death in Paradise"
+    },
+    {
+      "title": "05:34 elapsed",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-21"
     },
     {
       "title": "Iron Man",
