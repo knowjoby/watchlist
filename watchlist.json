@@ -52,7 +52,9 @@
       "date": "2026-12-22",
       "minutes": 100,
       "progress": 95,
+      "nearEnd": true,
       "resume": "https://www.netflix.com/watch/82061938",
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdOiaAjgySQjxeq7NtGYBwsA-r0UjIeLF91OO_f_31pWc9epKI0THuGjNAZwh_XLlTUaO6fY3uxBmhFIyNkMuvCCSx2uLlEGnu7RU7mBHPWC7r00wD48dSrBOw.jpg?r=0e7",
       "language": "English"
     },
     {
