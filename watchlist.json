@@ -51,8 +51,8 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-22",
-      "minutes": 15,
-      "progress": 17,
+      "minutes": 17,
+      "progress": 18,
       "resume": "https://www.netflix.com/watch/82061938",
       "language": "English"
     },
@@ -409,13 +409,14 @@
     {
       "title": "Madden",
       "type": "movie",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-11-21",
       "minutes": 8,
       "progress": 8,
       "resume": "https://www.primevideo.com/detail/0FN87WS3K5HE631QWEHLFTBS0J",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/63a3a155019e4de8d92e7a2ca03ffba854bc66a4b3f7193f463c643ed9d17eca.jpg"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/63a3a155019e4de8d92e7a2ca03ffba854bc66a4b3f7193f463c643ed9d17eca.jpg",
+      "updated": "2026-11-23T17:24:01.069Z"
     },
     {
       "title": "BTS: THE RETURN",
@@ -1140,13 +1141,6 @@
       "language": "British",
       "pick": "Good to watch",
       "why": "Attenborough nature doc"
-    },
-    {
-      "title": "Madden",
-      "type": "series",
-      "status": "paused",
-      "platform": "Prime Video",
-      "updated": "2026-11-23T17:24:01.069Z"
     },
     {
       "title": "Luther",
