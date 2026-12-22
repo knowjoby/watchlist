@@ -17,13 +17,14 @@
     {
       "title": "The Hunting Wives",
       "type": "series",
-      "status": "logged",
+      "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 43,
       "progress": 96,
       "episodes": 1,
-      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABW7Uc2GFIX00SAT61N4urTZOhh792es1Bj15D4Qvhs31ZHsPHm-UMV6xqIOibfWWKyRe9guWTA6TnGKn_vS78oD23J42T32ex7iizkaBlwW-23JHiqXlm9CKqg.jpg?r=1aa"
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABW7Uc2GFIX00SAT61N4urTZOhh792es1Bj15D4Qvhs31ZHsPHm-UMV6xqIOibfWWKyRe9guWTA6TnGKn_vS78oD23J42T32ex7iizkaBlwW-23JHiqXlm9CKqg.jpg?r=1aa",
+      "updated": "2026-12-22T10:50:28.292Z"
     },
     {
       "title": "Pursuit of Jade",
@@ -38,32 +39,28 @@
       "updated": "2026-12-22T10:45:38.833Z"
     },
     {
-      "title": "Netflix title 82706180",
+      "title": "Proxies",
       "type": "unsorted",
-      "status": "logged",
+      "status": "watching",
       "platform": "Netflix",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Netflix title 82070338",
-      "type": "unsorted",
-      "status": "logged",
-      "platform": "Netflix",
-      "date": "2026-12-22"
+      "date": "2026-12-22",
+      "minutes": 1,
+      "progress": 2
     },
     {
       "title": "My Royal Nemesis",
       "type": "series",
-      "status": "logged",
+      "status": "watched",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 0,
-      "progress": 2
+      "progress": 2,
+      "updated": "2026-12-22T10:50:30.823Z"
     },
     {
       "title": "Lioness - Season 2",
       "type": "series",
-      "status": "logged",
+      "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-22",
       "minutes": 13,
@@ -105,16 +102,9 @@
       "why": "Cosy spin-off of Death in Paradise"
     },
     {
-      "title": "05:34 elapsed",
-      "type": "series",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-21"
-    },
-    {
       "title": "Iron Man",
       "type": "movie",
-      "status": "logged",
+      "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-20",
       "minutes": 27,
@@ -155,26 +145,12 @@
       "updated": "2026-12-20T12:17:36.210Z"
     },
     {
-      "title": "Dylan Llewellyn",
-      "type": "unsorted",
-      "status": "paused",
-      "platform": "Prime Video",
-      "date": "2026-12-19"
-    },
-    {
       "title": "Buying London",
       "type": "series",
       "status": "dropped",
       "platform": "Netflix",
       "date": "2026-12-19",
       "updated": "2026-12-20T12:17:43.655Z"
-    },
-    {
-      "title": "appropriate for age 7 and above",
-      "type": "unsorted",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-19"
     },
     {
       "title": "Unforgotten",
@@ -204,7 +180,7 @@
     {
       "title": "The Chelsea Detective",
       "type": "series",
-      "status": "logged",
+      "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-16",
       "minutes": 0,
@@ -214,7 +190,7 @@
     {
       "title": "Mrs Brown's Boys",
       "type": "series",
-      "status": "logged",
+      "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-16",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/887d724feb409e8dd54d205ddb723e71fe77e4871cde5dce156e030e024c8e32.jpg"
@@ -389,7 +365,7 @@
     {
       "title": "Madden",
       "type": "movie",
-      "status": "logged",
+      "status": "watching",
       "platform": "Prime Video",
       "date": "2026-11-21",
       "minutes": 8,
@@ -906,7 +882,7 @@
     {
       "title": "Masterplan",
       "type": "movie",
-      "status": "logged",
+      "status": "watching",
       "platform": "Prime Video",
       "date": "2026-10-18",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/6d0d1f4836544a45337d07a91ac2249fa69c3f2bcca9f24b8bf0664b022b5ada.png"
