@@ -50,7 +50,7 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-22",
-      "minutes": 4,
+      "minutes": 5,
       "progress": 5,
       "resume": "https://www.netflix.com/watch/82061938"
     },
@@ -1177,14 +1177,6 @@
       "platform": "Hotstar",
       "rating": 9.0,
       "updated": "2026-11-23T17:28:22.113Z"
-    },
-    {
-      "title": "Episode 8",
-      "type": "series",
-      "status": "watching",
-      "platform": "Netflix",
-      "rating": 10.0,
-      "updated": "2026-12-10T15:02:56.405Z"
     },
     {
       "title": "Death in Paradise",
