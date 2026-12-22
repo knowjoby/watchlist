@@ -153,6 +153,8 @@ def captured(fm):
         i.pop("progress", None)
         if (n := num(fm.get("episode %"))) is not None:
             i["progress"] = max(0, min(100, round(n)))
+    if fm.get("near end") is True or str(fm.get("near end")).lower() == "true":
+        i["nearEnd"] = True
     if (u := resume_url(fm.get("resume url"))):
         i["resume"] = u
     if (p := poster(fm.get("cover"))):

@@ -27,6 +27,10 @@ h1{margin:0 0 6px;font-size:clamp(28px,5vw,40px);letter-spacing:-.02em}
 .filters .sep{width:1px;background:var(--line);margin:4px 4px}
 h3.more{font-size:15px;margin:36px 0 12px;color:var(--muted);font-weight:600}
 .morebtn{display:inline-block;margin-top:16px;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none}
+button.morebtn{font:inherit;font-size:14px;cursor:pointer;margin:0 8px 16px 0}
+#tonight .why{margin:0 0 4px;color:var(--muted);font-size:14px}
+#tonight .grid{margin:12px 0}
+#tonight h3.more{margin-top:0}
 .morebtn:hover{border-color:var(--fg)}
 .morebtn span{color:var(--muted);margin-left:4px}
 .filters button{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
@@ -65,6 +69,7 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;display:flex;flex-wrap:
 <nav class="tabs langs" role="tablist" aria-label="Language" id="langs"></nav>
 <nav class="tabs" role="tablist" aria-label="Viewing status" id="tabs"></nav>
 <div class="filters" role="group" aria-label="Filter" id="filters"></div>
+<div id="tonight"></div>
 <p class="count" id="count"></p>
 <ul class="grid" id="grid"></ul>
 <p class="empty" id="empty" hidden>Nothing here yet.</p>
@@ -95,11 +100,29 @@ ${i.date||i.minutes?`<p class="stat">${[i.date,i.minutes?"▶ "+hm(i.minutes)+" 
 ${i.progress!=null?`<div class="bar" aria-hidden="true"><span style="width:${i.progress}%"></span></div>`:""}
 ${i.lastEp&&!["watched","want"].includes(i.status)?`<p class="stat">Last watched: ${esc(i.lastEp)}</p>`:""}
 ${i.resume&&i.status!=="watched"?`<a class="resume" href="${esc(i.resume)}" target="_blank" rel="noopener noreferrer">${i.minutes?"▶ Resume on":"▶ Open on"} ${esc(i.platform||"the web")}</a>`:""}
+${i.nearEnd&&["watching","paused"].includes(i.status)?`<div class="meta"><span class="tag">Nearly finished</span></div>`:""}
 ${hold[i.status]?`<div class="meta"><span class="tag">${hold[i.status]}</span></div>`:""}
 </li>`;
 // Gone quiet: Watching, but neither played nor updated for 3 weeks. Statuses are changed in Obsidian.
 const touched=i=>Math.max(Date.parse((i.date||"")+"T00:00:00")||0,Date.parse(i.updated||"")||0);
 const goneQuiet=i=>i.status==="watching"&&touched(i)>0&&Date.now()-touched(i)>21*864e5;
+// Tonight: Want to watch + On hold, ranked by average rating for the language, picks and own rating. Same rules as Journals.
+let round=null;
+const tonight=list=>{
+  const avg={};for(const i of list)if(i.rating&&i.language)(avg[i.language]||=[]).push(i.rating);
+  const sum=a=>a.reduce((s,n)=>s+n,0),mean=l=>{const a=avg[l]||[];return (sum(a)+16)/(a.length+2)};
+  const day=new Date().toLocaleDateString("en-CA"),mix=t=>{let h=7;for(const c of day+t)h=(h*31+c.charCodeAt(0))>>>0;return h%100/80};
+  return list.filter(i=>["want","paused"].includes(i.status)&&i.type!=="unsorted"&&!["Tamil","Malayalam","Hindi"].includes(i.language)).map(i=>{
+    const a=avg[i.language]||[];
+    const why=i.rating?`Rated ${i.rating}/10`:i.pick==="Should watch"?"On the Should watch list":a.length>1?`${i.language} titles rated ${(sum(a)/a.length).toFixed(1)} on average`:i.progress>5&&i.type==="movie"?`${i.progress}% in`:i.status==="want"?"On the watchlist":"On hold";
+    return {i,why,score:mean(i.language)+(i.pick==="Should watch"?1.5:i.pick?.5:0)+(i.rating?i.rating-8:0)+(i.status==="want"?.5:0)+mix(i.title)}}).sort((a,b)=>b.score-a.score||a.i.title.localeCompare(b.i.title))};
+function renderTonight(show){
+  const el=document.getElementById("tonight"),p=show?tonight(items):[];
+  if(!p.length){el.innerHTML="";return}
+  if(round===null){el.innerHTML='<button class="morebtn" data-n="open">What should I watch tonight?</button>';return}
+  if(round*3>=p.length)round=0;const three=p.slice(round*3,round*3+3);
+  el.innerHTML=`<h3 class="more">Tonight</h3>${three.map(x=>`<p class="why">${esc(x.i.title)} — ${esc(x.why)}</p>`).join("")}<ul class="grid">${three.map(x=>card(x.i)).join("")}</ul><button class="morebtn" data-n="next">Show 3 others</button><button class="morebtn" data-n="close">Close</button>`}
+document.getElementById("tonight").addEventListener("click",e=>{const n=e.target.closest("button[data-n]")?.dataset.n;if(!n)return;round=n==="open"?0:n==="next"?round+1:null;render()});
 function render(){
   const langs=[["all","All"],...LANGS.filter(l=>all.some(i=>i.language===l)).map(l=>[slug(l),l])];if(all.some(i=>!i.language))langs.push(["other","Other"]);
   if(!langs.some(([k])=>k===lang))lang="all";
@@ -109,6 +132,7 @@ function render(){
   const T=TABS.find(t=>t[0]===tab)||TABS[0];
   document.getElementById("tabs").innerHTML=TABS.filter(([k,,fn])=>k!=="other"||k===T[0]||items.some(fn)).map(([k,l,fn])=>`<a href="#${lang}/${k}" role="tab" aria-selected="${k===T[0]}">${l}<span>${items.filter(fn).length}</span></a>`).join("");
   const inTab=items.filter(T[2]);
+  renderTonight(T[0]==="watching");
   const plats=[...new Set(inTab.map(i=>i.platform).filter(Boolean))].sort();
   if(plat&&!plats.includes(plat))plat="";
   const chip=(k,l,on)=>`<button data-k="${esc(k)}" aria-pressed="${on}">${esc(l)}</button>`;
