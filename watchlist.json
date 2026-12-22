@@ -8,13 +8,11 @@
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 47,
-      "episodes": 3,
       "lastEp": "E8 of 16",
-      "progress": 31,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81517179",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABUa08z1AcWfFGVlXdpmRGO3E5VYlaUd0sP-Ds11o9IJC1LpNMl6tAp_a3oUNH2MhFlWwskbQkOhNI9VqOSZtY7QsBogjVPW95Y1MppHaFjjOUtFYMJR316Dqbg.jpg?r=82c",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "The Hunting Wives",
@@ -26,10 +24,10 @@
       "episodes": 1,
       "lastEp": "S1 E1 of 8 · Strange and Unfamiliar Places",
       "progress": 96,
+      "language": "English",
       "resume": "https://www.netflix.com/watch/82070337",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABW7Uc2GFIX00SAT61N4urTZOhh792es1Bj15D4Qvhs31ZHsPHm-UMV6xqIOibfWWKyRe9guWTA6TnGKn_vS78oD23J42T32ex7iizkaBlwW-23JHiqXlm9CKqg.jpg?r=1aa",
-      "updated": "2026-12-22T10:50:28.292Z",
-      "language": "English"
+      "updated": "2026-12-22T10:50:28.292Z"
     },
     {
       "title": "Pursuit of Jade",
@@ -38,9 +36,10 @@
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 116,
-      "episodes": 4,
+      "episodes": 2,
       "lastEp": "E30 of 40",
       "progress": 66,
+      "language": "Chinese",
       "resume": "https://www.netflix.com/watch/82706211",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47",
       "updated": "2026-12-22T10:45:38.833Z"
@@ -51,8 +50,8 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-22",
-      "minutes": 17,
-      "progress": 18,
+      "minutes": 20,
+      "progress": 21,
       "resume": "https://www.netflix.com/watch/82061938",
       "language": "English"
     },
@@ -65,7 +64,9 @@
       "minutes": 0,
       "lastEp": "E1 of 14 · The Vixen and the Beast",
       "progress": 2,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/82682341",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/624/1561134.jpg",
       "updated": "2026-12-22T10:50:30.823Z"
     },
     {
@@ -87,13 +88,11 @@
       "platform": "Netflix",
       "date": "2026-12-21",
       "minutes": 3,
-      "episodes": 1,
       "lastEp": "E2 of 10",
-      "progress": 93,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81947713",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTG-D7XcwWisIXEUDHtDLN-96wTKzYmK7mocU1O3ysfXmafQu3JnkC6HiGRx8LTGuOEzVYc2yt3LDe8MqMGOoh0RYxxuDt-AmJ_RnbNP2nu6SmjhLP7H_6i6Dg.jpg?r=38b",
-      "updated": "2026-12-10T13:07:54.440Z",
-      "language": "Korean"
+      "updated": "2026-12-10T13:07:54.440Z"
     },
     {
       "title": "Give Me Some Sugah",
@@ -111,9 +110,9 @@
       "minutes": 119,
       "episodes": 1,
       "lastEp": "Season 1",
+      "language": "British",
       "resume": "https://www.primevideo.com/detail/0PE8Y3OUVM19HQ4CM8QVH6HM2H",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
-      "language": "British",
       "pick": "Good to watch",
       "why": "Cosy spin-off of Death in Paradise"
     },
@@ -125,7 +124,8 @@
       "date": "2026-12-20",
       "minutes": 27,
       "progress": 30,
-      "resume": "https://www.hotstar.com/in/movies/iron-man/1660000038/watch"
+      "resume": "https://www.hotstar.com/in/movies/iron-man/1660000038/watch",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg"
     },
     {
       "title": "The Trauma Code: Heroes on Call",
@@ -134,6 +134,7 @@
       "platform": "Netflix",
       "date": "2026-12-19",
       "lastEp": "S1 E1 of 8 · Enter Doctor Maniac",
+      "language": "Korean",
       "resume": "https://www.netflix.com/title/81677665",
       "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeNxvgaGmw_CEQTAqAboq_CaHWSmWb8zlvlq_HqWBesBvkH_7_c_4q6R0EV5k-w1p6bEBVR2kHPGPjNPnKEbC65NcEKz-C5qs7-w5TWcvOFTIaTs5558aek8EA.jpg?r=aad",
       "updated": "2026-12-20T12:18:13.684Z"
@@ -171,6 +172,8 @@
       "platform": "Netflix",
       "date": "2026-12-19",
       "lastEp": "S1 E1 of 7 · Let the Property Games Begin",
+      "language": "English",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283153.jpg",
       "updated": "2026-12-20T12:17:43.655Z"
     },
     {
@@ -180,11 +183,12 @@
       "platform": "BBC Player",
       "date": "2026-12-17",
       "minutes": 74,
-      "episodes": 2,
+      "episodes": 1,
+      "language": "British",
+      "newSeason": "Season 7 · from 2027-01-03",
       "resume": "https://www.primevideo.com/detail/0P1N7MP4KTXA62QDZC0P321JYZ",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/c524cc03b783338ebc0b1e4f026a64536f5924a804bedce5180733880bd07cce.jpg",
       "updated": "2026-12-18T15:29:39.289Z",
-      "language": "British",
       "pick": "Should watch",
       "why": "Cold-case crime with real twists, like Catch the Ghost"
     },
@@ -208,6 +212,7 @@
       "date": "2026-12-16",
       "minutes": 0,
       "lastEp": "Season 1",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0R0S64G6EHFD6R7MI7VA4O65ZS",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/c4e1990c791f1f301893122658347a48b6e96a77aad64fa9ba8f3127f2861766.jpg"
     },
@@ -245,11 +250,12 @@
       "minutes": 222,
       "episodes": 3,
       "lastEp": "Season 2",
+      "language": "British",
+      "newSeason": "Season 3 · from 2027-01-01",
       "resume": "https://www.primevideo.com/detail/0QYG16UEAAGKYZ2T4NSNLS2KMS",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/7ca8bc8842e8a6ae1ecd2a2038ac77ea62cd009c28cacbcc6b7732cf643ab9b0.jpg",
       "rating": 10.0,
       "updated": "2026-12-18T15:29:48.437Z",
-      "language": "British",
       "pick": "Should watch",
       "why": "Short twisty betrayal thriller"
     },
@@ -260,11 +266,11 @@
       "platform": "Prime Video",
       "date": "2026-12-14",
       "lastEp": "Season 1",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0FWFT7BJR1JMSXUS45MHBYXA79",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/07658548bb0fa2888f9b906f7a62c5bbaac62ca72863e9b00551f105897498a2.jpg",
       "rating": 10.0,
       "updated": "2026-12-22T10:45:32.875Z",
-      "language": "English",
       "minutes": 85,
       "episodes": 1
     },
@@ -275,6 +281,7 @@
       "platform": "Prime Video",
       "date": "2026-12-13",
       "minutes": 3,
+      "language": "Korean",
       "resume": "https://www.primevideo.com/region/eu/detail/0O5IAYMQF0PYMOUPRXYUZTG1UG",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d9595db409161333f2238fd695ba9877d5f2f0f498c8fc95bcddfb2adb063f01.jpg",
       "updated": "2026-12-10T11:55:59.488Z"
@@ -286,8 +293,9 @@
       "platform": "Netflix",
       "date": "2026-12-11",
       "lastEp": "S1 E10 of 16 · The Girl Who Cried Wolf",
-      "updated": "2026-11-23T00:00:00.000Z",
-      "language": "Korean"
+      "language": "Korean",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/260/651608.jpg",
+      "updated": "2026-11-23T00:00:00.000Z"
     },
     {
       "title": "Agent Kim Reactivated",
@@ -298,11 +306,11 @@
       "minutes": 65,
       "lastEp": "E9 of 10",
       "progress": 39,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/82682368",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABe66ZfRPEinZXytBa_HzVCgjSvn5MlAVJ6p6wlnguDu0uFBIqi_H3Vfr_Hqr4x8C-nYgJGII8pO89k1gEmI0k_mGqVoXSXS7oYPZneVRlY49mQC-AUJnhPz-fQ.jpg?r=2b7",
       "rating": 10.0,
-      "updated": "2026-11-29T07:01:30.262Z",
-      "language": "Korean"
+      "updated": "2026-11-29T07:01:30.262Z"
     },
     {
       "title": "The Office [US]",
@@ -311,8 +319,9 @@
       "platform": "Prime Video",
       "date": "2026-12-10",
       "lastEp": "S2 E2 of 22",
-      "updated": "2026-12-10T13:26:29.910Z",
-      "language": "English"
+      "language": "English",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg",
+      "updated": "2026-12-10T13:26:29.910Z"
     },
     {
       "title": "The WONDERfools",
@@ -321,13 +330,12 @@
       "platform": "Netflix",
       "date": "2026-12-01",
       "minutes": 27,
-      "episodes": 1,
       "lastEp": "E4 of 8 · Boon the King Duck vs Wunderkinder",
       "progress": 30,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81948316",
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABd6XpF5O6A0Nn1N6DFN1APYNhe6Q_ZWBvavB5-5E1qS8xoJMlxyOvJt31--gJ6xBAmHKivxXUh0n9x_AKWZptC7da3tWHXBAfSRafyqOwIt17HFOwzWD2DXS3Q.jpg?r=00e",
-      "updated": "2026-12-10T11:55:12.471Z",
-      "language": "Korean"
+      "updated": "2026-12-10T11:55:12.471Z"
     },
     {
       "title": "Hometown Cha-Cha-Cha",
@@ -336,15 +344,13 @@
       "platform": "Netflix",
       "date": "2026-11-27",
       "minutes": 203,
-      "episodes": 5,
+      "episodes": 1,
       "lastEp": "E16 of 16",
-      "progress": 98,
-      "nearEnd": true,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81473200",
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABZ9jyqu9P1GZ9vjMCT5Gb5Jf4PArluPRFczOSFwefGeHWaAaays8-Ws3iYaagfl4-aQ2gNPe-G5T6wP0A5AqgsWoAHBY_yj4dzapnk0pFUW7iv4z05nQeZKpXw.jpg?r=120",
       "rating": 9.0,
-      "updated": "2026-11-29T07:01:05.963Z",
-      "language": "Korean"
+      "updated": "2026-11-29T07:01:05.963Z"
     },
     {
       "title": "The Park Maniac",
@@ -374,10 +380,10 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-11-23",
+      "language": "Korean",
       "resume": "https://www.primevideo.com/region/eu/detail/0JDXN52BBYO17WCCPIHN600007",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/8bc4e5e601f20c32203d8e5f6350bffc8364f9209583450e5a59f553b9369aa3.jpg",
-      "updated": "2026-11-23T18:09:57.047Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:09:57.047Z"
     },
     {
       "title": "Sunshine Through the Rain",
@@ -386,9 +392,9 @@
       "platform": "Netflix",
       "date": "2026-11-21",
       "minutes": 25,
-      "episodes": 1,
       "lastEp": "E2 of 24 · The Driven",
       "progress": 20,
+      "language": "Chinese",
       "resume": "https://www.netflix.com/watch/83112500",
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWXptTJG9P03IHY26j8SlfI0Ca1JEUXq3FOpOwkVQ4AezD0R7p5s3-m0tSgDHQyScp09_LCiECGeDWH_s65E4dTp7-hGrGvvyACXiAobB0iHxr2RxILqzAXH3g.jpg?r=177",
       "updated": "2026-11-23T18:08:01.427Z"
@@ -402,6 +408,7 @@
       "minutes": 140,
       "episodes": 2,
       "lastEp": "Season 1",
+      "language": "Chinese",
       "resume": "https://www.primevideo.com/detail/0OZPF5N82TTJ6GHE6UY524WBCO",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/1eb4a6a0c1580d590a572563bfe90207930c151bccd34d0aae198e996782b04b.jpg",
       "updated": "2026-11-23T18:08:01.427Z"
@@ -451,13 +458,12 @@
       "platform": "Netflix",
       "date": "2026-11-20",
       "minutes": 36,
-      "episodes": 1,
       "lastEp": "E14 of 36",
       "progress": 48,
+      "language": "Chinese",
       "resume": "https://www.netflix.com/watch/82055488",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSWiq9wp6kJJ0dlPEKkic5-ydWcws5VqHkmbZ_BijF1hhfAnqcR8wKIsoD2xyHUtJBe6hCTdccYePI05hTGEXakVANaqIS_1eKwnNzuDA9CdgmHpOq_fewTU0A.jpg?r=8d1",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Chinese"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "Head Over Heels",
@@ -466,11 +472,11 @@
       "platform": "Prime Video",
       "date": "2026-11-20",
       "minutes": 0,
+      "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0R3NHDUD9NF34XPICIPWSY0W34",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/a4de00b9ca912728d5f3a37f1c541b6cbbb36b42f370a6e1d7abaf2ccb973e60.jpg",
       "rating": 8.0,
-      "updated": "2026-11-23T17:48:08.452Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:48:08.452Z"
     },
     {
       "title": "When the Phone Rings",
@@ -481,10 +487,10 @@
       "minutes": 34,
       "lastEp": "E8 of 12",
       "progress": 52,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81913682",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXRviZ3E3XS9HGuHnJphftPlARtffrZLt3fK-ADRf85b29YYU5wecYRO_IjNtpHOzavwTWBOjmKeaHwdxfQ6bPf7hBY0cXt1PigogXvVSSROZ_qjM20ULgp8kw.jpg?r=c4d",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "See You at Work Tomorrow!",
@@ -493,6 +499,7 @@
       "platform": "Prime Video",
       "date": "2026-11-12",
       "minutes": 34,
+      "language": "Korean",
       "resume": "https://www.primevideo.com/region/eu/detail/0ST7PJ3HBU9ZGO9OM614KQ9YEI",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/9c37f9650d4391e34d8a767acf9b0ce17026e5cb22752a074c1991590a039869.jpg",
       "updated": "2026-11-23T18:08:01.427Z"
@@ -504,12 +511,12 @@
       "platform": "Prime Video",
       "date": "2026-11-10",
       "minutes": 272,
-      "episodes": 5,
+      "episodes": 4,
+      "language": "Korean",
       "resume": "https://www.primevideo.com/region/eu/detail/0T18Y5DAT4Z37VADYO4GYEBI7E",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/01785e7cb49efe7676fe487795e5434b2728c441207c2dba52fa395328816327.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:25:07.008Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:25:07.008Z"
     },
     {
       "title": "100 Days My Prince",
@@ -517,10 +524,10 @@
       "status": "want",
       "platform": "Prime Video",
       "date": "2026-11-10",
+      "language": "Korean",
       "resume": "https://www.primevideo.com/region/eu/detail/0I9O59YZSEH11QYER43ID7RZB8",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/92cab6e4a8d1eb786ec95a7752e498c0c037a1b6559f417580eb1efa6e60fe53.jpg",
-      "updated": "2026-11-23T17:48:39.685Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:48:39.685Z"
     },
     {
       "title": "Weightlifting Fairy Kim Bok Joo",
@@ -532,10 +539,10 @@
       "episodes": 1,
       "lastEp": "E6 of 16",
       "progress": 2,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/80188549",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABS_s1P27r3FSbur0Mlg8DVP5m5sFV2c-C0TKrIcZAl18cLue22BJ4SZV9oMeiVIg82Tm7RBG9-Z4hKoiX9BmG1X2_-5pKw68fFLPlMtMZMoCRbn1AxKjcVJchw.jpg?r=a5e",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "The Mongoose",
@@ -556,10 +563,7 @@
       "platform": "Netflix",
       "date": "2026-11-09",
       "minutes": 61,
-      "episodes": 2,
-      "lastEp": "E25 of 25",
-      "progress": 97,
-      "nearEnd": true,
+      "lastEp": "E25",
       "resume": "https://www.netflix.com/watch/81705667",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdX6_Q0KY4CgLNgGhHYJayfewqUVRGrMvWOSDULEyGQ_TqVKQ2HgOWiE5FgTj8y0mY2i9CD0xVbCd_eyAlweguBsqkHGD06AFndmE6P0j6-8FQkFElAbTv7WJg.jpg?r=047",
       "updated": "2026-11-23T18:08:01.427Z",
@@ -574,10 +578,10 @@
       "minutes": 21,
       "lastEp": "E1 of 10 · There’s No Such Thing as Fate. Nevertheless,",
       "progress": 42,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81435651",
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSWd8tl1GBXLxJQE4mG25vty0f3nzNSlvCzR45XxoAXkrvev73QCTTMbRTYuY075gf0CzIs0nduMO1zTvUg6p5EPQW80y-tZs6hDoB4iu9HFd3Dhl-OaCK91YA.jpg?r=714",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "Another Miss Oh - Season 1",
@@ -587,10 +591,10 @@
       "date": "2026-11-08",
       "minutes": 8,
       "lastEp": "Season 1",
+      "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0Q7X207IQZGUQWL7RC5IJRW787",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/00d940807d6b9a34e21f2ff8dd348d9abb7e5dd53c20a83492762c93f8040ef6.jpg",
-      "updated": "2026-11-23T18:09:57.047Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:09:57.047Z"
     },
     {
       "title": "Reply 1988 - Season 1",
@@ -616,11 +620,11 @@
       "minutes": 0,
       "lastEp": "E19 · Lottery",
       "progress": 0,
+      "language": "English",
       "resume": "https://www.netflix.com/watch/81340700",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXz45GCo5fAQhzkM5wsIoKy0rzn4vNx8bje06ip5697dz_djSBtH24dXDlOCPhgn6G_2ZmG2PKNtUsqNamGZitJ0FeGNCeRcHa3FyYLPcoq2Ma9XL4CLkNOWZw.jpg?r=de5",
       "rating": 10.0,
-      "updated": "2026-11-23T17:25:48.699Z",
-      "language": "English"
+      "updated": "2026-11-23T17:25:48.699Z"
     },
     {
       "title": "Descendants of the Sun",
@@ -629,13 +633,13 @@
       "platform": "Netflix",
       "date": "2026-11-03",
       "minutes": 102,
-      "episodes": 4,
+      "episodes": 2,
       "lastEp": "E6 of 16",
       "progress": 94,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/80124004",
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABYFpZGV4ukze7IzlkqTxTF4blZhaCTZy3t2DdlSQB6IQh5xzS-rZjvgak56cjM8CaWWrVfQyW2TdvmzxSP2wjORINrQOiPu-JUAmdSB4-RqQp3XA55f7hm1bXg.jpg?r=ad7",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "Dynamite Kiss",
@@ -644,13 +648,12 @@
       "platform": "Netflix",
       "date": "2026-11-02",
       "minutes": 205,
-      "episodes": 8,
+      "episodes": 2,
       "lastEp": "E2 of 14 · Gone With a Kiss",
-      "progress": 97,
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/82037594",
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWebZxRukWfs7Ag18GyWotOjyvZSAw24wrM8kCNOy9nqR_2JWm50bSnoNYow5QCLu0OeUgyjd1FXLhR_17wdouNcaaohjtBgV8kg0EccgsSWspMrFR4QUO9Maw.jpg?r=a69",
-      "updated": "2026-11-23T18:08:01.427Z",
-      "language": "Korean"
+      "updated": "2026-11-23T18:08:01.427Z"
     },
     {
       "title": "The Legend of Kitchen Soldier",
@@ -660,11 +663,11 @@
       "date": "2026-11-01",
       "minutes": 191,
       "episodes": 2,
+      "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0I6ZI5AIS2XYJQ28CTL9Q8BEQH",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/0b0297a9b85e26f16acaf200cd3e7efc3b36b9eef78d898ea12d13d03043d8b1.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:26:01.132Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:26:01.132Z"
     },
     {
       "title": "Elsbeth",
@@ -674,10 +677,10 @@
       "date": "2026-10-31",
       "minutes": 2,
       "lastEp": "S1 E1 of 10",
-      "progress": 43,
+      "language": "English",
       "resume": "https://www.hotstar.com/in/shows/elsbeth/1271397544/pilot/1271397557/watch",
-      "updated": "2026-11-23T18:09:57.047Z",
-      "language": "English"
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611949.jpg",
+      "updated": "2026-11-23T18:09:57.047Z"
     },
     {
       "title": "Crash Landing on You",
@@ -686,10 +689,10 @@
       "platform": "Netflix",
       "date": "2026-10-31",
       "lastEp": "E9 of 16",
+      "language": "Korean",
       "resume": "https://www.netflix.com/watch/81205767",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABb7vrw2J6O_YfQDbOpPwqledz8sdothn3leW96_yt6buwsSXT9x4EdPWT407IWEo-zZEBzL6ZSKEkd9nabpYqTkIScW0rZnHrN69L2o43RHjzNCpvi_wEzeJkg.jpg?r=cbd",
-      "updated": "2026-11-23T17:26:12.232Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:26:12.232Z"
     },
     {
       "title": "Mouse - Season 1",
@@ -698,11 +701,11 @@
       "platform": "Prime Video",
       "date": "2026-10-26",
       "lastEp": "Season 1",
+      "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0Q7ZLOXN8MW7XH3U3E2ZEH7KJC",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/45964e3cfcee8da2af1d1a03700131d13d543bcad599fe6c68e0a0411b1f207c.jpg",
       "rating": 8.0,
-      "updated": "2026-11-23T17:26:21.515Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:26:21.515Z"
     },
     {
       "title": "Marry My Husband - Season 1",
@@ -711,10 +714,10 @@
       "platform": "Prime Video",
       "date": "2026-10-26",
       "lastEp": "Season 1",
+      "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0GTXVEHQIU41SC8KT8FIINPHQ3",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/2fad52243a84d1e717a32ae82810913f741a9495f1f39c8f491544434f212f56.jpg",
-      "updated": "2026-11-23T17:26:15.593Z",
-      "language": "Korean"
+      "updated": "2026-11-23T17:26:15.593Z"
     },
     {
       "title": "The Vineyard - Series 1",
@@ -722,6 +725,7 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-24",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0KRIKA67JVRZJEJ281D9Y2Z09A",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/f21c588601f86985cbfe072fbdfc7be46369bd5bdccd05669c2743cb8de0cbc9.jpg",
       "updated": "2026-11-23T17:26:48.845Z"
@@ -733,10 +737,10 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "lastEp": "Season 2",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0P0IX8BPTXNADB13NNAA1MJRCY",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/067629e9b25a30206dfa145b8de960e8bbf8660a78fd23cdc05532654059b74b.jpg",
-      "updated": "2026-11-23T17:26:51.229Z",
-      "language": "English"
+      "updated": "2026-11-23T17:26:51.229Z"
     },
     {
       "title": "Royal Pains",
@@ -744,10 +748,10 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-24",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0GJV02UAHC3F01PNRIB4EZGE2S",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/04a398f062cb0be53b859a89003f8100090bfac7afb6e74da6b7c876680886b3.jpg",
-      "updated": "2026-11-23T17:59:15.623Z",
-      "language": "English"
+      "updated": "2026-11-23T17:59:15.623Z"
     },
     {
       "title": "Neagley - Season 1",
@@ -756,10 +760,10 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "lastEp": "Season 1",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0RZB1U1IL8TB1J9Z2UN3UF7H2C",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/cf8571eb4966570ab82a526bdc456c7478bf1a6305db0ddceb4951e0d2a8e3cd.jpg",
-      "updated": "2026-11-23T17:27:02.857Z",
-      "language": "English"
+      "updated": "2026-11-23T17:27:02.857Z"
     },
     {
       "title": "Matlock Season 1",
@@ -792,10 +796,10 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "lastEp": "Season 4",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0ORZ86EUXBQHD0TAPT7J4UNPQZ",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/8acfe2c26541e4d852e7a82925e391181458de6b9314bf9da0a8cf63b08375af.jpg",
-      "updated": "2026-11-23T17:26:30.438Z",
-      "language": "English"
+      "updated": "2026-11-23T17:26:30.438Z"
     },
     {
       "title": "Friends Sex and Games - Season 1",
@@ -815,10 +819,10 @@
       "platform": "Prime Video",
       "date": "2026-10-24",
       "lastEp": "Season 2",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0KDA89W4CZS0CS944NNMORLIIT",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d52e3dc7ec98d1bc9c8235e7c511b355615b000c7b8c1a4839b516d6556576ec.jpg",
-      "updated": "2026-11-23T17:26:24.950Z",
-      "language": "English"
+      "updated": "2026-11-23T17:26:24.950Z"
     },
     {
       "title": "The West Wing - Season 1",
@@ -827,10 +831,10 @@
       "platform": "Prime Video",
       "date": "2026-10-23",
       "lastEp": "Season 1",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0O3PONZNJJE4ZQ7018PX6U1EP3",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/288cf52f41022c158673bcf4802c71e84ab9bfb0d779d7a5e5c8f29984066c36.jpg",
-      "updated": "2026-11-23T17:27:05.989Z",
-      "language": "English"
+      "updated": "2026-11-23T17:27:05.989Z"
     },
     {
       "title": "Yeh Hai Mohabbatein",
@@ -849,10 +853,10 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-20",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0P0YE2NZC28RLCAD6IIZD5ET1Z",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/70cfd8ccb589268cabdb353af8ff6b70b67fa534c1adc76c9313f95bbd3b1fa6.jpg",
-      "updated": "2026-11-23T17:27:33.766Z",
-      "language": "English"
+      "updated": "2026-11-23T17:27:33.766Z"
     },
     {
       "title": "VisionQuest",
@@ -904,9 +908,10 @@
       "platform": "JioHotstar",
       "date": "2026-10-20",
       "lastEp": "S1 E8 of 8",
+      "language": "English",
       "resume": "https://www.hotstar.com/in/shows/lanterns/1271680756/dirt-and-stars/1271710981/watch",
-      "updated": "2026-11-23T17:27:16.593Z",
-      "language": "English"
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592971.jpg",
+      "updated": "2026-11-23T17:27:16.593Z"
     },
     {
       "title": "Heartbreak Motel",
@@ -1016,11 +1021,11 @@
       "platform": "Prime Video",
       "date": "2026-10-17",
       "lastEp": "Season 4",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0R245YWI2U7TB3YKMV1JWUFGT7",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/0627f6d742759bf51af05a2657fdfe5b6ef72a905e036b7b321da601b7670371.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:28:55.936Z",
-      "language": "English"
+      "updated": "2026-11-23T17:28:55.936Z"
     },
     {
       "title": "Disclosure Day",
@@ -1040,11 +1045,11 @@
       "platform": "Netflix",
       "date": "2026-10-16",
       "lastEp": "E1 · The Call",
+      "language": "English",
       "resume": "https://www.netflix.com/watch/81497983",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABaiK7DfS5MTdFGEa9IiXKl6IOQATekfsUqA9g_jfyLVTr_uT-AmpOkCwxrr-nbxatm91wRbSwwn0QCQ-iEOHIvk7EK30ShTsASOITWvTvknDGSBdwtuYw2ayqw.jpg?r=78b",
       "rating": 10.0,
-      "updated": "2026-11-23T17:29:24.003Z",
-      "language": "English"
+      "updated": "2026-11-23T17:29:24.003Z"
     },
     {
       "title": "The Beast in Me",
@@ -1052,10 +1057,10 @@
       "status": "paused",
       "platform": "Netflix",
       "date": "2026-10-16",
+      "language": "English",
       "resume": "https://www.netflix.com/watch/81775039",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcvgAkeRUf3LmQAMcTbGh9mujdqDPmL0ehhWXFh7F5UiEdj5pMEL6Ap0JMvKFQGF56IT9xtsIqwZiRUZREDlqnzDn99hxt7jOBqBG2T3J1pXg3u3gu0PSeJQ2Q.jpg?r=5af",
-      "updated": "2026-11-23T17:29:17.437Z",
-      "language": "English"
+      "updated": "2026-11-23T17:29:17.437Z"
     },
     {
       "title": "How To Get To Heaven From Belfast",
@@ -1063,10 +1068,10 @@
       "status": "paused",
       "platform": "Netflix",
       "date": "2026-10-16",
+      "language": "British",
       "resume": "https://www.netflix.com/watch/81767771",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdTWIV4G42W4gKwOf_bhr-HbWpz9msu90TWPQxGeIuJDsfSmV7TWRFOHP2qbkz72qxTjDnKTNrRSmEoHeVYdViuzE5Eetk7QjzL14TUlhE8d7gyUBdjntN171w.jpg?r=071",
-      "updated": "2026-11-23T17:29:10.829Z",
-      "language": "British"
+      "updated": "2026-11-23T17:29:10.829Z"
     },
     {
       "title": "Carrie - Season 1",
@@ -1075,11 +1080,11 @@
       "platform": "Prime Video",
       "date": "2026-10-16",
       "lastEp": "Season 1",
+      "language": "English",
       "resume": "https://www.primevideo.com/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/40e274a42079222c662efded33193ca4baef6c6427e47d67b3c88d4b187a00ab.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:29:08.565Z",
-      "language": "English"
+      "updated": "2026-11-23T17:29:08.565Z"
     },
     {
       "title": "Animals",
