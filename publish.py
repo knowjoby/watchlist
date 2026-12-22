@@ -17,7 +17,7 @@ CAPTURE = HOME / "Library/Application Support/ObsidianCapture"
 MANUAL_DIR = pathlib.Path(os.environ.get("WATCHLIST_DIR") or HOME / "Desktop/jwriteshere/Jobs life/🏡 Life/🎬 Watchlist")
 REPO = pathlib.Path(__file__).resolve().parent
 OUT = REPO / "watchlist.json"
-POSTER_HOSTS = ("nflxso.net", "nflximg.net", "media-amazon.com", "hotstar.com", "primevideo.com", "flixster.com")
+POSTER_HOSTS = ("nflxso.net", "nflximg.net", "media-amazon.com", "hotstar.com", "primevideo.com", "flixster.com", "static.tvmaze.com", "upload.wikimedia.org")
 KINDS = {"movie": "movie", "movies": "movie", "film": "movie", "films": "movie", "series": "series", "tv": "series",
          "tvshow": "series", "tvshows": "series", "tvseries": "series", "seriestvshow": "series", "television": "series",
          "video": "video", "videos": "video", "youtube": "video", "other": "unsorted"}
@@ -153,6 +153,10 @@ def captured(fm):
         i.pop("progress", None)
         if (n := num(fm.get("episode %"))) is not None:
             i["progress"] = max(0, min(100, round(n)))
+    if (l := lang_of(fm)):
+        i["language"] = l
+    if fm.get("new season"):
+        i["newSeason"] = str(fm["new season"])[:60]
     if fm.get("near end") is True or str(fm.get("near end")).lower() == "true":
         i["nearEnd"] = True
     if (u := resume_url(fm.get("resume url"))):

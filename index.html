@@ -100,6 +100,7 @@ ${i.date||i.minutes?`<p class="stat">${[i.date,i.minutes?"▶ "+hm(i.minutes)+" 
 ${i.progress!=null?`<div class="bar" aria-hidden="true"><span style="width:${i.progress}%"></span></div>`:""}
 ${i.lastEp&&!["watched","want"].includes(i.status)?`<p class="stat">Last watched: ${esc(i.lastEp)}</p>`:""}
 ${i.resume&&i.status!=="watched"?`<a class="resume" href="${esc(i.resume)}" target="_blank" rel="noopener noreferrer">${i.minutes?"▶ Resume on":"▶ Open on"} ${esc(i.platform||"the web")}</a>`:""}
+${i.newSeason&&(["watched","watching"].includes(i.status)||i.rating>=7&&i.status!=="dropped")?`<p class="stat">🆕 ${esc(i.newSeason)}</p>`:""}
 ${i.nearEnd&&["watching","paused"].includes(i.status)?`<div class="meta"><span class="tag">Nearly finished</span></div>`:""}
 ${hold[i.status]?`<div class="meta"><span class="tag">${hold[i.status]}</span></div>`:""}
 </li>`;
