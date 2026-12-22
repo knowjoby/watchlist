@@ -44,6 +44,8 @@ h3.more{font-size:15px;margin:36px 0 12px;color:var(--muted);font-weight:600}
 .card h2{margin:0;font-size:17px}
 .card h2 small{color:var(--muted);font-weight:400}
 .card p{margin:0;color:var(--muted);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.resume{color:var(--accent);font-size:14px;text-decoration:none}
+.resume:hover{text-decoration:underline}
 .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto;font-size:12.5px}
 .tag{background:var(--tag);padding:2px 8px;border-radius:999px;color:var(--muted)}
 .watching{color:var(--accent);background:transparent;border:1px solid currentColor}
@@ -89,10 +91,15 @@ ${i.poster?`<img class="poster" loading="lazy" referrerpolicy="no-referrer" src=
 <p class="kicker">${kind[i.type]||"Title"}${i.platform?" · "+esc(i.platform):""}${i.year?" · "+i.year:""}</p>
 <h2>${esc(i.title)}</h2>
 ${i.take||i.why?`<p>${esc(i.take||i.why)}</p>`:""}
-${i.date||i.minutes?`<p class="stat">${[i.date,i.minutes?"▶ "+hm(i.minutes)+" played":"",i.progress!=null?i.progress+"% through":"",i.episodes?i.episodes+" ep"+(i.episodes>1?"s":"")+" finished":""].filter(Boolean).join(" · ")}</p>`:""}
+${i.date||i.minutes?`<p class="stat">${[i.date,i.minutes?"▶ "+hm(i.minutes)+" played":"",i.progress!=null?i.progress+"% through"+(i.type==="series"?" this episode":""):"",i.episodes?i.episodes+" ep"+(i.episodes>1?"s":"")+" finished":""].filter(Boolean).join(" · ")}</p>`:""}
 ${i.progress!=null?`<div class="bar" aria-hidden="true"><span style="width:${i.progress}%"></span></div>`:""}
+${i.lastEp&&!["watched","want"].includes(i.status)?`<p class="stat">Last watched: ${esc(i.lastEp)}</p>`:""}
+${i.resume&&i.status!=="watched"?`<a class="resume" href="${esc(i.resume)}" target="_blank" rel="noopener noreferrer">${i.minutes?"▶ Resume on":"▶ Open on"} ${esc(i.platform||"the web")}</a>`:""}
 ${hold[i.status]?`<div class="meta"><span class="tag">${hold[i.status]}</span></div>`:""}
 </li>`;
+// Gone quiet: Watching, but neither played nor updated for 3 weeks. Statuses are changed in Obsidian.
+const touched=i=>Math.max(Date.parse((i.date||"")+"T00:00:00")||0,Date.parse(i.updated||"")||0);
+const goneQuiet=i=>i.status==="watching"&&touched(i)>0&&Date.now()-touched(i)>21*864e5;
 function render(){
   const langs=[["all","All"],...LANGS.filter(l=>all.some(i=>i.language===l)).map(l=>[slug(l),l])];if(all.some(i=>!i.language))langs.push(["other","Other"]);
   if(!langs.some(([k])=>k===lang))lang="all";
@@ -108,15 +115,16 @@ function render(){
   const types=[["all","All"],["movie","Movies"],["series","Series"]].filter(([k])=>k==="all"||inTab.some(i=>i.type===k));
   document.getElementById("filters").innerHTML=types.map(([k,l])=>chip("t:"+k,l,type===k)).join("")+(plats.length>1?`<span class="sep"></span>`+plats.map(p=>chip("p:"+p,p,plat===p)).join(""):"");
   const shown=inTab.filter(i=>(type==="all"||i.type===type)&&(!plat||i.platform===plat)).sort(sorter(T[0]));
+  const stale=shown.filter(goneQuiet),fresh=shown.filter(i=>!goneQuiet(i));
   const picks=lang==="british"&&T[0]==="want"&&shown.some(i=>i.pick);
-  document.getElementById("grid").innerHTML=picks?"":shown.map(card).join("");
+  document.getElementById("grid").innerHTML=picks?"":fresh.map(card).join("");
   if(picks){const order=["Should watch","Good to watch",""];const byT=(a,b)=>a.title.localeCompare(b.title);document.getElementById("grid").outerHTML='<div id="grid">'+order.map(g=>{const r=shown.filter(i=>(i.pick||"")===g).sort(byT);return r.length?`<h3 class="more">${g||"Other British"} <span>${r.length}</span></h3><ul class="grid">${r.map(card).join("")}</ul>`:""}).join("")+'</div>'}
-  else if(document.getElementById("grid").tagName!=="UL"){document.getElementById("grid").outerHTML='<ul class="grid" id="grid">'+shown.map(card).join("")+'</ul>'}
+  else if(document.getElementById("grid").tagName!=="UL"){document.getElementById("grid").outerHTML='<ul class="grid" id="grid">'+fresh.map(card).join("")+'</ul>'}
   document.getElementById("count").textContent=`${shown.length} title${shown.length===1?"":"s"}`;
   document.getElementById("empty").hidden=shown.length>0;
-  let more="";
+  let more="";const quiet=stale.length?`<h3 class="more">Gone quiet · not played for 3 weeks or more</h3><ul class="grid">${stale.map(card).join("")}</ul>`:"";
   if(T[0]==="watching"&&type==="all"&&!plat){const done=items.filter(TABS.find(t=>t[0]==="watched")[2]).sort(byDate);if(done.length)more=`<h3 class="more">Recently watched</h3><ul class="grid">${done.slice(0,5).map(card).join("")}</ul>`+(done.length>5?`<a class="morebtn" href="#${lang}/watched">More watched <span>${done.length}</span></a>`:"")}
-  document.getElementById("more").innerHTML=more;
+  document.getElementById("more").innerHTML=quiet+more;
 }
 document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const [g,v]=[b.dataset.k.slice(0,1),b.dataset.k.slice(2)];if(g==="t")type=v;else plat=plat===v?"":v;render()});
 function route(){const h=location.hash.slice(1).split("/");const [l,t]=h.length>1?h:["all",h[0]];lang=l||"all";tab=TABS.some(x=>x[0]===t)?t:"watching";type="all";plat="";render()}

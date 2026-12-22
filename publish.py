@@ -7,7 +7,7 @@ Mirrors the Journals plugin's "Movies & Series" tab. Sources (frontmatter only, 
      Notes categorised Journal/Reflection are skipped: their titles are personal.
   3. Rotten Tomatoes watchlist notes in the same folder (source: rotten-tomatoes).
   4. Hand-made notes in the Jobs life vault's Watchlist folder. `publish: false` there hides a title.
-Published fields: title, type, language, pick, why, platform, date, minutes, progress, episodes, status, rating (out of 10), year, take, poster URL.
+Published fields: title, type, language, pick, why, platform, date, minutes, progress, episodes, last episode, link to the title on its service, status, rating (out of 10), year, take, poster URL.
 """
 import json, os, pathlib, re, subprocess, sys
 from datetime import datetime, timezone
@@ -94,6 +94,12 @@ def safe_url(url):
     return url if url.startswith("https://") and any(host == h or host.endswith("." + h) for h in POSTER_HOSTS) else None
 
 
+def resume_url(url):
+    """Plain link to the title on its own service; anything else (other hosts, query strings) is not published."""
+    m = re.fullmatch(r"https://www\.(?:netflix|primevideo|hotstar)\.com/[\w./-]+", str(url or ""))
+    return m.group(0) if m else None
+
+
 def poster(cover):
     if not isinstance(cover, str) or "Media Log/Artwork/" not in cover:
         return None
@@ -141,6 +147,14 @@ def captured(fm):
         i["progress"] = max(0, min(100, round(n)))
     if (n := num(fm.get("episodes finished"))):
         i["episodes"] = int(n)
+    if fm.get("last episode"):
+        i["lastEp"] = str(fm["last episode"])[:100]
+    if i["type"] == "series":  # only the last episode's position means anything for a series
+        i.pop("progress", None)
+        if (n := num(fm.get("episode %"))) is not None:
+            i["progress"] = max(0, min(100, round(n)))
+    if (u := resume_url(fm.get("resume url"))):
+        i["resume"] = u
     if (p := poster(fm.get("cover"))):
         i["poster"] = p
     return i
@@ -290,6 +304,10 @@ def collect():
         st = {}
     kinds = {"movie": "Movie", "series": "Series", "unsorted": "Other"}
     for i in items.values():
+        if i.get("auto") and i["type"] != "unsorted":  # chosen before the title's type was known
+            if (s := STATUS.get(str((st.get("mediaStatuses") or {}).get("Other:" + i["title"].lower().strip(), "")).lower())):
+                i["status"] = s
+                i.pop("auto", None)
         k = kinds[i["type"]] + ":" + i["title"].lower().strip()
         if (s := STATUS.get(str((st.get("mediaStatuses") or {}).get(k, "")).lower())):
             i["status"] = s
@@ -309,7 +327,7 @@ def collect():
         top = items[keys[0]]
         for k in keys[1:]:
             o = items.pop(k)
-            for f in ("poster", "minutes", "progress", "episodes", "platform", "year", "take", "language", "pick", "why"):
+            for f in ("poster", "minutes", "progress", "episodes", "lastEp", "resume", "platform", "year", "take", "language", "pick", "why"):
                 if f in o and f not in top:
                     top[f] = o[f]
             if o.get("date", "") > top.get("date", ""):
@@ -317,7 +335,7 @@ def collect():
     typed = {norm(i["title"]): i for i in items.values() if i["type"] != "unsorted"}
     for k, i in list(items.items()):
         if i["type"] == "unsorted" and (t := typed.get(norm(i["title"]))):
-            for f in ("poster", "minutes", "progress", "episodes", "date", "platform", "language"):
+            for f in ("poster", "minutes", "progress", "episodes", "lastEp", "resume", "date", "platform", "language"):
                 if f in i and f not in t:
                     t[f] = i[f]
             del items[k]
