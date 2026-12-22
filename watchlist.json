@@ -20,24 +20,32 @@
       "status": "logged",
       "platform": "Netflix",
       "date": "2026-12-22",
-      "minutes": 42,
-      "progress": 92,
+      "minutes": 43,
+      "progress": 96,
       "episodes": 1,
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABW7Uc2GFIX00SAT61N4urTZOhh792es1Bj15D4Qvhs31ZHsPHm-UMV6xqIOibfWWKyRe9guWTA6TnGKn_vS78oD23J42T32ex7iizkaBlwW-23JHiqXlm9CKqg.jpg?r=1aa"
     },
     {
       "title": "Pursuit of Jade",
       "type": "series",
-      "status": "watching",
+      "status": "watched",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 116,
       "progress": 73,
       "episodes": 4,
-      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47"
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47",
+      "updated": "2026-12-22T10:45:38.833Z"
     },
     {
       "title": "Netflix title 82706180",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Netflix",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Netflix title 82070338",
       "type": "unsorted",
       "status": "logged",
       "platform": "Netflix",
@@ -244,12 +252,12 @@
     {
       "title": "Dexter: Resurrection, Season 1",
       "type": "series",
-      "status": "watching",
+      "status": "watched",
       "platform": "Prime Video",
       "date": "2026-12-14",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/07658548bb0fa2888f9b906f7a62c5bbaac62ca72863e9b00551f105897498a2.jpg",
       "rating": 10.0,
-      "updated": "2026-11-23T17:59:15.623Z",
+      "updated": "2026-12-22T10:45:32.875Z",
       "language": "English",
       "minutes": 85,
       "progress": 95,
