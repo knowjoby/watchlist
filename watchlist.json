@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "title": "Pursuit of Jade",
+      "type": "series",
+      "status": "watching",
+      "platform": "Netflix",
+      "date": "2026-12-22",
+      "minutes": 76,
+      "progress": 63,
+      "episodes": 2,
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47"
+    },
+    {
+      "title": "Netflix title 82706180",
+      "type": "unsorted",
+      "status": "logged",
+      "platform": "Netflix",
+      "date": "2026-12-22"
+    },
     {
       "title": "Teach You a Lesson",
       "type": "series",
@@ -13,24 +31,6 @@
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTG-D7XcwWisIXEUDHtDLN-96wTKzYmK7mocU1O3ysfXmafQu3JnkC6HiGRx8LTGuOEzVYc2yt3LDe8MqMGOoh0RYxxuDt-AmJ_RnbNP2nu6SmjhLP7H_6i6Dg.jpg?r=38b",
       "updated": "2026-12-10T13:07:54.440Z",
       "language": "Korean"
-    },
-    {
-      "title": "Pursuit of Jade",
-      "type": "series",
-      "status": "watching",
-      "platform": "Netflix",
-      "date": "2026-12-21",
-      "minutes": 75,
-      "progress": 64,
-      "episodes": 2,
-      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47"
-    },
-    {
-      "title": "Netflix title 82706180",
-      "type": "unsorted",
-      "status": "logged",
-      "platform": "Netflix",
-      "date": "2026-12-21"
     },
     {
       "title": "Give Me Some Sugah",
