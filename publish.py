@@ -129,6 +129,8 @@ def captured(fm):
         return None
     i = base(fm["title"], k if k in ("movie", "series") else "unsorted")
     i["status"] = STATUS.get(str(fm.get("status", "")).lower(), "logged")
+    if str(fm.get("auto status", "")).lower() in ("default", "laptop"):
+        i["auto"] = True  # Watching by default, not chosen: never outranks a status the owner set
     if fm.get("platform"):
         i["platform"] = str(fm["platform"])[:40]
     if (d := date_of(fm.get("date"))):
@@ -152,6 +154,8 @@ def review(fm, stem):
         return None
     i = base(fm.get("title") or stem, k)
     i["status"] = STATUS.get(str(fm.get("status", "")).lower(), "logged")
+    if not fm.get("status"):  # no status chosen yet: Watching, as in Journals
+        i["status"], i["auto"] = "watching", True
     if fm.get("platform"):
         i["platform"] = str(fm["platform"])[:40]
     if (d := date_of(fm.get("date"))):
@@ -234,9 +238,10 @@ def merge(items, new, fuzzy=False):
     if not old:
         items[key] = new
         return
-    m = {**old, **{k: v for k, v in new.items() if k not in ("title", "type", "status", "date", "poster")}}
-    if new["status"] != "logged":
+    m = {**old, **{k: v for k, v in new.items() if k not in ("title", "type", "status", "date", "poster", "auto")}}
+    if new["status"] != "logged" and (not new.get("auto") or old["status"] == "logged"):
         m["status"] = new["status"]
+        m["auto"] = new.get("auto")
     if new.get("date", "") > old.get("date", ""):
         m["date"] = new["date"]
     if not old.get("poster") and new.get("poster"):
@@ -288,10 +293,11 @@ def collect():
         k = kinds[i["type"]] + ":" + i["title"].lower().strip()
         if (s := STATUS.get(str((st.get("mediaStatuses") or {}).get(k, "")).lower())):
             i["status"] = s
+            i.pop("auto", None)
         if (n := num((st.get("mediaRatings") or {}).get(k))) and 0 < n <= 10:
             i["rating"] = round(n, 1)
     # One show captured from two Prime pages ("Time" and "Time - Season 1") is one title, as in Journals.
-    rank = lambda i: (i["status"] != "logged", bool(i.get("rating")), i.get("date", ""))
+    rank = lambda i: (i["status"] != "logged" and not i.get("auto"), i["status"] != "logged", bool(i.get("rating")), i.get("date", ""))
     groups = {}
     for k, i in items.items():
         if i["type"] in ("movie", "series") and norm(i["title"]):
@@ -315,6 +321,8 @@ def collect():
                 if f in i and f not in t:
                     t[f] = i[f]
             del items[k]
+    for i in items.values():
+        i.pop("auto", None)
     return sorted(items.values(), key=lambda i: (i.get("date", ""), i["title"].lower()), reverse=True)
 
 

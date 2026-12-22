@@ -100,7 +100,7 @@ function render(){
   items=all.filter(inLang);
   document.getElementById("langs").innerHTML=langs.map(([k,l])=>`<a href="#${k}/${tab}" role="tab" aria-selected="${k===lang}">${esc(l)}<span>${all.filter(i=>k==="all"||(k==="other"?!i.language:slug(i.language||"")===k)).length}</span></a>`).join("");
   const T=TABS.find(t=>t[0]===tab)||TABS[0];
-  document.getElementById("tabs").innerHTML=TABS.map(([k,l,fn])=>`<a href="#${lang}/${k}" role="tab" aria-selected="${k===T[0]}">${l}<span>${items.filter(fn).length}</span></a>`).join("");
+  document.getElementById("tabs").innerHTML=TABS.filter(([k,,fn])=>k!=="other"||k===T[0]||items.some(fn)).map(([k,l,fn])=>`<a href="#${lang}/${k}" role="tab" aria-selected="${k===T[0]}">${l}<span>${items.filter(fn).length}</span></a>`).join("");
   const inTab=items.filter(T[2]);
   const plats=[...new Set(inTab.map(i=>i.platform).filter(Boolean))].sort();
   if(plat&&!plats.includes(plat))plat="";
