@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "title": "Twenty Five Twenty One",
@@ -32,7 +32,7 @@
     {
       "title": "Pursuit of Jade",
       "type": "series",
-      "status": "watched",
+      "status": "dropped",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 116,
@@ -42,12 +42,13 @@
       "language": "Chinese",
       "resume": "https://www.netflix.com/watch/82706211",
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSmm2asHnpcPLWoP9V2E5D_bctksdvS9G7qgO5SqmKmK3XCCYU96fHoczOaAw8v0feTkE01AgedNWsEOmtiKyzdyp3quTfxypj0DGFla21sWVY86-RtWN6OW4Q.jpg?r=f47",
-      "updated": "2026-12-22T10:45:38.833Z"
+      "rating": 10.0,
+      "updated": "2026-12-23T02:14:04.150Z"
     },
     {
       "title": "Proxies",
       "type": "movie",
-      "status": "watching",
+      "status": "watched",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 100,
@@ -55,12 +56,14 @@
       "nearEnd": true,
       "resume": "https://www.netflix.com/watch/82061938",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABdOiaAjgySQjxeq7NtGYBwsA-r0UjIeLF91OO_f_31pWc9epKI0THuGjNAZwh_XLlTUaO6fY3uxBmhFIyNkMuvCCSx2uLlEGnu7RU7mBHPWC7r00wD48dSrBOw.jpg?r=0e7",
+      "rating": 10.0,
+      "updated": "2026-12-23T02:13:46.253Z",
       "language": "English"
     },
     {
       "title": "My Royal Nemesis",
       "type": "series",
-      "status": "watched",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-22",
       "minutes": 0,
@@ -69,7 +72,8 @@
       "language": "Korean",
       "resume": "https://www.netflix.com/watch/82682341",
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABe5YoAni98F4jZpDshPsRzx2smDT-B5mtBbFxdGOswLCnMxF-DlXAi2xEWk1u8QLB9EcDjVz2723CtD5gApukkBgFmbNZOJIF9Cwi-ySI2l2SkLzRyjXeCuutg.jpg?r=0ba",
-      "updated": "2026-12-22T10:50:30.823Z"
+      "rating": 9.0,
+      "updated": "2026-12-23T02:14:10.458Z"
     },
     {
       "title": "Lioness - Season 2",
