@@ -766,7 +766,9 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-24",
+      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0KRIKA67JVRZJEJ281D9Y2Z09A",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f21c588601f86985cbfe072fbdfc7be46369bd5bdccd05669c2743cb8de0cbc9.jpg",
       "updated": "2026-11-23T17:26:48.845Z"
     },
     {
@@ -1061,7 +1063,7 @@
       "lastEp": "Season 4",
       "language": "English",
       "resume": "https://www.primevideo.com/detail/0R245YWI2U7TB3YKMV1JWUFGT7",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/445/1114081.jpg",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/0627f6d742759bf51af05a2657fdfe5b6ef72a905e036b7b321da601b7670371.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:28:55.936Z"
     },
