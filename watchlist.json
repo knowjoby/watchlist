@@ -744,6 +744,7 @@
       "lastEp": "Season 1",
       "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0Q7ZLOXN8MW7XH3U3E2ZEH7KJC",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/45964e3cfcee8da2af1d1a03700131d13d543bcad599fe6c68e0a0411b1f207c.jpg",
       "rating": 8.0,
       "updated": "2026-11-23T17:26:21.515Z"
     },
@@ -765,7 +766,6 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-24",
-      "language": "English",
       "resume": "https://www.primevideo.com/region/eu/detail/0KRIKA67JVRZJEJ281D9Y2Z09A",
       "updated": "2026-11-23T17:26:48.845Z"
     },
@@ -847,6 +847,7 @@
       "date": "2026-10-24",
       "lastEp": "Season 1",
       "resume": "https://www.primevideo.com/region/eu/detail/0H2DDYAPU71IM3Q94KEEXEBGSN",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c10f729266b1fbacd89fb3e3f468f3a20a6b95cec376eddeceafd96ec4a0e9b9.jpg",
       "updated": "2026-11-23T17:26:28.181Z"
     },
     {
@@ -1119,7 +1120,7 @@
       "lastEp": "Season 1",
       "language": "English",
       "resume": "https://www.primevideo.com/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2",
-      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611660.jpg",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/40e274a42079222c662efded33193ca4baef6c6427e47d67b3c88d4b187a00ab.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:29:08.565Z"
     },
