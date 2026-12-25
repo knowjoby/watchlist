@@ -2,6 +2,17 @@
   "updated": "2026-12-25",
   "items": [
     {
+      "title": "The Gentlemen",
+      "type": "series",
+      "status": "watching",
+      "platform": "Netflix",
+      "date": "2026-12-25",
+      "lastEp": "E3 · Where's My Weed At?",
+      "language": "English",
+      "resume": "https://www.netflix.com/watch/81646431",
+      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXErtfbFpJLAm-vN0jWD2BER5_diVwRYU372PmgBJn83TC6ePifUi9lWnku_Jmk2lPiuwXthdzbFlWHa5s4uUPpwCH3-Tq_SqrD7xQAUxcRRvaWCwDfj3kR08w.jpg?r=6c9"
+    },
+    {
       "title": "Love in Disguise",
       "type": "series",
       "status": "paused",
