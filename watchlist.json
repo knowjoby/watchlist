@@ -7,12 +7,26 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-25",
-      "minutes": 4,
+      "minutes": 5,
       "lastEp": "E4 · An Unsympathetic Gentleman",
-      "progress": 14,
+      "progress": 19,
       "language": "English",
       "resume": "https://www.netflix.com/watch/81646432",
       "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXErtfbFpJLAm-vN0jWD2BER5_diVwRYU372PmgBJn83TC6ePifUi9lWnku_Jmk2lPiuwXthdzbFlWHa5s4uUPpwCH3-Tq_SqrD7xQAUxcRRvaWCwDfj3kR08w.jpg?r=6c9"
+    },
+    {
+      "title": "Teach You a Lesson",
+      "type": "series",
+      "status": "watching",
+      "platform": "Netflix",
+      "date": "2026-12-25",
+      "minutes": 4,
+      "lastEp": "E3 of 10",
+      "progress": 4,
+      "language": "Korean",
+      "resume": "https://www.netflix.com/watch/81947714",
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTG-D7XcwWisIXEUDHtDLN-96wTKzYmK7mocU1O3ysfXmafQu3JnkC6HiGRx8LTGuOEzVYc2yt3LDe8MqMGOoh0RYxxuDt-AmJ_RnbNP2nu6SmjhLP7H_6i6Dg.jpg?r=38b",
+      "updated": "2026-12-10T13:07:54.440Z"
     },
     {
       "title": "Love in Disguise",
@@ -111,19 +125,6 @@
       "resume": "https://www.primevideo.com/region/eu/detail/0NEU51TQATGQ3M2LA8GP5VDZPP",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/6e741bdc129a77207e8d6de5a537112a046ead6850efefeb0c4c2237ce55ad0b.jpg",
       "language": "English"
-    },
-    {
-      "title": "Teach You a Lesson",
-      "type": "series",
-      "status": "watching",
-      "platform": "Netflix",
-      "date": "2026-12-21",
-      "minutes": 3,
-      "lastEp": "E2 of 10",
-      "language": "Korean",
-      "resume": "https://www.netflix.com/watch/81947713",
-      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTG-D7XcwWisIXEUDHtDLN-96wTKzYmK7mocU1O3ysfXmafQu3JnkC6HiGRx8LTGuOEzVYc2yt3LDe8MqMGOoh0RYxxuDt-AmJ_RnbNP2nu6SmjhLP7H_6i6Dg.jpg?r=38b",
-      "updated": "2026-12-10T13:07:54.440Z"
     },
     {
       "title": "Give Me Some Sugah",
