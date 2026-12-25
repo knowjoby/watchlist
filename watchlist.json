@@ -2,6 +2,22 @@
   "updated": "2026-12-25",
   "items": [
     {
+      "title": "Unforgotten",
+      "type": "series",
+      "status": "paused",
+      "platform": "BBC Player",
+      "date": "2026-12-25",
+      "minutes": 75,
+      "episodes": 1,
+      "language": "British",
+      "newSeason": "Season 7 · from 2027-01-03",
+      "resume": "https://www.primevideo.com/detail/0P1N7MP4KTXA62QDZC0P321JYZ",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c524cc03b783338ebc0b1e4f026a64536f5924a804bedce5180733880bd07cce.jpg",
+      "updated": "2026-12-18T15:29:39.289Z",
+      "pick": "Should watch",
+      "why": "Cold-case crime with real twists, like Catch the Ghost"
+    },
+    {
       "title": "The Gentlemen",
       "type": "series",
       "status": "watching",
@@ -79,8 +95,8 @@
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-25",
-      "minutes": 21,
-      "progress": 71,
+      "minutes": 23,
+      "progress": 76,
       "resume": "https://www.primevideo.com/region/eu/detail/0PE8Y3OUVM19HQ4CM8QVH6HM2H"
     },
     {
@@ -238,22 +254,6 @@
       "language": "English",
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283153.jpg",
       "updated": "2026-12-20T12:17:43.655Z"
-    },
-    {
-      "title": "Unforgotten",
-      "type": "series",
-      "status": "paused",
-      "platform": "BBC Player",
-      "date": "2026-12-17",
-      "minutes": 74,
-      "episodes": 1,
-      "language": "British",
-      "newSeason": "Season 7 · from 2027-01-03",
-      "resume": "https://www.primevideo.com/detail/0P1N7MP4KTXA62QDZC0P321JYZ",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c524cc03b783338ebc0b1e4f026a64536f5924a804bedce5180733880bd07cce.jpg",
-      "updated": "2026-12-18T15:29:39.289Z",
-      "pick": "Should watch",
-      "why": "Cold-case crime with real twists, like Catch the Ghost"
     },
     {
       "title": "Time",
