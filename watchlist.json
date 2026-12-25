@@ -7,9 +7,9 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-25",
-      "minutes": 5,
+      "minutes": 7,
       "lastEp": "E1 of 20",
-      "progress": 12,
+      "progress": 15,
       "language": "Korean",
       "resume": "https://www.netflix.com/watch/81406071",
       "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTYR82ORh02RZFzJPG3yQBE1VsL-rwI5U3VQnRTUA3_9HhXxc__ZEg0tYG6zYm5aVZNquI_z9hExb61ykFoXK7OUPTKVkkUPZPVPLu2q6AhxMMe9JBpvzGzDAw.jpg?r=050"
@@ -33,7 +33,7 @@
     {
       "title": "The Gentlemen",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-25",
       "minutes": 5,
@@ -41,33 +41,36 @@
       "progress": 19,
       "language": "English",
       "resume": "https://www.netflix.com/watch/81646432",
-      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXErtfbFpJLAm-vN0jWD2BER5_diVwRYU372PmgBJn83TC6ePifUi9lWnku_Jmk2lPiuwXthdzbFlWHa5s4uUPpwCH3-Tq_SqrD7xQAUxcRRvaWCwDfj3kR08w.jpg?r=6c9"
+      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABXErtfbFpJLAm-vN0jWD2BER5_diVwRYU372PmgBJn83TC6ePifUi9lWnku_Jmk2lPiuwXthdzbFlWHa5s4uUPpwCH3-Tq_SqrD7xQAUxcRRvaWCwDfj3kR08w.jpg?r=6c9",
+      "updated": "2026-12-25T16:37:01.382Z"
     },
     {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "type": "movie",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-25",
       "minutes": 3,
       "progress": 2,
       "resume": "https://www.netflix.com/watch/82054606",
-      "poster": "https://occ-0-6501-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTpYFMvpBpJ2DgUG8fnwKCM5OAfjUqyIrC0aHFhqFdU6KMjZ1s8-nVyZpb_fDP0rLXvTQNjty8y3LY7kAqyJJc-BatYeRmW8zcsNePJhsi5kjcO2BzVSD7hEJw.jpg?r=ca3"
+      "poster": "https://occ-0-6501-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTpYFMvpBpJ2DgUG8fnwKCM5OAfjUqyIrC0aHFhqFdU6KMjZ1s8-nVyZpb_fDP0rLXvTQNjty8y3LY7kAqyJJc-BatYeRmW8zcsNePJhsi5kjcO2BzVSD7hEJw.jpg?r=ca3",
+      "updated": "2026-12-25T16:37:08.721Z"
     },
     {
       "title": "The Body",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-25",
       "minutes": 2,
       "resume": "https://www.netflix.com/watch/81989718",
-      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSYK1H64m2xFlOAUMIkJD_pKuNBhbegZsDu4WLdR_hU5pYEzLa7DUlOCPlwAbISGSSnKo-Xdo3tBKVLPssnRBtbEIeSim6Ubsk-bTzxVg9G3zDepj0VZbBMQPA.jpg?r=f4e"
+      "poster": "https://occ-0-6501-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSYK1H64m2xFlOAUMIkJD_pKuNBhbegZsDu4WLdR_hU5pYEzLa7DUlOCPlwAbISGSSnKo-Xdo3tBKVLPssnRBtbEIeSim6Ubsk-bTzxVg9G3zDepj0VZbBMQPA.jpg?r=f4e",
+      "updated": "2026-12-25T16:37:13.704Z"
     },
     {
       "title": "Teach You a Lesson",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-25",
       "minutes": 5,
@@ -76,7 +79,7 @@
       "language": "Korean",
       "resume": "https://www.netflix.com/watch/81947714",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTG-D7XcwWisIXEUDHtDLN-96wTKzYmK7mocU1O3ysfXmafQu3JnkC6HiGRx8LTGuOEzVYc2yt3LDe8MqMGOoh0RYxxuDt-AmJ_RnbNP2nu6SmjhLP7H_6i6Dg.jpg?r=38b",
-      "updated": "2026-12-10T13:07:54.440Z"
+      "updated": "2026-12-25T16:37:04.561Z"
     },
     {
       "title": "Love in Disguise",
@@ -88,19 +91,19 @@
       "resume": "https://www.primevideo.com/detail/0MPZ6T67ID7CSEYWBDOP7K5PMS",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/1848fd19986acf5cfdbb8146ad614999d5cebfae637c8c6b7e681ade803710b2.png",
       "rating": 6.0,
-      "updated": "2026-12-22T11:19:44.395Z"
+      "updated": "2026-12-25T16:36:49.137Z"
     },
     {
       "title": "Final Table",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-25",
       "minutes": 15,
       "language": "Korean",
       "resume": "https://www.primevideo.com/detail/0Q0ZVIHZ259YV8NVCDT6X5J0DS",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d9595db409161333f2238fd695ba9877d5f2f0f498c8fc95bcddfb2adb063f01.jpg",
-      "updated": "2026-12-10T11:55:59.488Z"
+      "updated": "2026-12-25T16:36:54.065Z"
     },
     {
       "title": "Beyond Paradise",
@@ -213,13 +216,15 @@
     {
       "title": "Iron Man",
       "type": "movie",
-      "status": "watching",
+      "status": "watched",
       "platform": "JioHotstar",
       "date": "2026-12-20",
       "minutes": 27,
       "progress": 30,
       "resume": "https://www.hotstar.com/in/movies/iron-man/1660000038/watch",
-      "poster": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg"
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg",
+      "rating": 10.0,
+      "updated": "2026-12-25T16:37:31.786Z"
     },
     {
       "title": "The Trauma Code: Heroes on Call",
@@ -273,24 +278,26 @@
     {
       "title": "The Chelsea Detective",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-16",
       "minutes": 0,
       "lastEp": "Season 1",
       "language": "English",
       "resume": "https://www.primevideo.com/detail/0R0S64G6EHFD6R7MI7VA4O65ZS",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c4e1990c791f1f301893122658347a48b6e96a77aad64fa9ba8f3127f2861766.jpg"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c4e1990c791f1f301893122658347a48b6e96a77aad64fa9ba8f3127f2861766.jpg",
+      "updated": "2026-12-25T16:37:58.179Z"
     },
     {
       "title": "Mrs Brown's Boys",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Prime Video",
       "date": "2026-12-16",
       "lastEp": "Season 5",
       "resume": "https://www.primevideo.com/detail/0S283449FFEAJR0HH11ROW0C0D",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/887d724feb409e8dd54d205ddb723e71fe77e4871cde5dce156e030e024c8e32.jpg"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/887d724feb409e8dd54d205ddb723e71fe77e4871cde5dce156e030e024c8e32.jpg",
+      "updated": "2026-12-25T16:37:52.087Z"
     },
     {
       "title": "Ghosts",
@@ -310,7 +317,7 @@
     {
       "title": "Doctor Foster",
       "type": "series",
-      "status": "watched",
+      "status": "want",
       "platform": "BBC Player",
       "date": "2026-12-16",
       "minutes": 222,
@@ -321,7 +328,7 @@
       "resume": "https://www.primevideo.com/detail/0QYG16UEAAGKYZ2T4NSNLS2KMS",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/7ca8bc8842e8a6ae1ecd2a2038ac77ea62cd009c28cacbcc6b7732cf643ab9b0.jpg",
       "rating": 10.0,
-      "updated": "2026-12-18T15:29:48.437Z",
+      "updated": "2026-12-25T16:38:21.245Z",
       "pick": "Should watch",
       "why": "Short twisty betrayal thriller"
     },
@@ -343,18 +350,18 @@
     {
       "title": "It's Okay to Not Be Okay",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2026-12-11",
       "lastEp": "S1 E10 of 16 · The Girl Who Cried Wolf",
       "language": "Korean",
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/260/651608.jpg",
-      "updated": "2026-11-23T00:00:00.000Z"
+      "updated": "2026-12-25T16:38:07.421Z"
     },
     {
       "title": "Agent Kim Reactivated",
       "type": "series",
-      "status": "watching",
+      "status": "watched",
       "platform": "Netflix",
       "date": "2026-12-11",
       "minutes": 65,
@@ -364,7 +371,7 @@
       "resume": "https://www.netflix.com/watch/82682368",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABe66ZfRPEinZXytBa_HzVCgjSvn5MlAVJ6p6wlnguDu0uFBIqi_H3Vfr_Hqr4x8C-nYgJGII8pO89k1gEmI0k_mGqVoXSXS7oYPZneVRlY49mQC-AUJnhPz-fQ.jpg?r=2b7",
       "rating": 10.0,
-      "updated": "2026-11-29T07:01:30.262Z"
+      "updated": "2026-12-25T16:38:03.309Z"
     },
     {
       "title": "The Office [US]",
@@ -389,7 +396,8 @@
       "language": "Korean",
       "resume": "https://www.netflix.com/watch/81948316",
       "poster": "https://occ-0-3195-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABd6XpF5O6A0Nn1N6DFN1APYNhe6Q_ZWBvavB5-5E1qS8xoJMlxyOvJt31--gJ6xBAmHKivxXUh0n9x_AKWZptC7da3tWHXBAfSRafyqOwIt17HFOwzWD2DXS3Q.jpg?r=00e",
-      "updated": "2026-12-10T11:55:12.471Z"
+      "rating": 6.0,
+      "updated": "2026-12-25T16:37:34.766Z"
     },
     {
       "title": "Hometown Cha-Cha-Cha",
@@ -794,7 +802,8 @@
       "language": "English",
       "resume": "https://www.primevideo.com/detail/0P0IX8BPTXNADB13NNAA1MJRCY",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/067629e9b25a30206dfa145b8de960e8bbf8660a78fd23cdc05532654059b74b.jpg",
-      "updated": "2026-11-23T17:26:51.229Z"
+      "rating": 2.0,
+      "updated": "2026-12-25T16:37:39.252Z"
     },
     {
       "title": "Royal Pains",
@@ -839,7 +848,8 @@
       "date": "2026-10-24",
       "lastEp": "Season 1",
       "resume": "https://www.primevideo.com/region/eu/detail/0MJFK5BDOS4K13C3WBUIB7NY98",
-      "updated": "2026-11-23T17:26:41.157Z",
+      "rating": 10.0,
+      "updated": "2026-12-25T16:37:36.411Z",
       "language": "English"
     },
     {
@@ -964,7 +974,8 @@
       "language": "English",
       "resume": "https://www.hotstar.com/in/shows/lanterns/1271680756/dirt-and-stars/1271710981/watch",
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592971.jpg",
-      "updated": "2026-11-23T17:27:16.593Z"
+      "rating": 10.0,
+      "updated": "2026-12-25T16:37:41.611Z"
     },
     {
       "title": "Heartbreak Motel",
@@ -1205,8 +1216,9 @@
       "type": "series",
       "status": "watched",
       "platform": "BBC Player",
+      "rating": 10.0,
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/16a77359cbad81be4477438b30678bc42aa67e6182dc7b3e7670a0db114371be.jpg",
-      "updated": "2026-12-16T14:08:52.080Z",
+      "updated": "2026-12-25T16:37:44.381Z",
       "language": "British",
       "pick": "Should watch",
       "why": "Serial-killer cases — for the Dexter fan"
@@ -1215,7 +1227,8 @@
       "title": "Jailer2",
       "type": "movie",
       "status": "watched",
-      "updated": "2026-11-23T17:28:47.870Z",
+      "rating": 10.0,
+      "updated": "2026-12-25T16:37:42.899Z",
       "language": "Tamil"
     },
     {
