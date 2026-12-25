@@ -90,14 +90,19 @@
       "updated": "2026-12-10T11:55:59.488Z"
     },
     {
-      "title": "Beyond Paradise S01",
-      "type": "unsorted",
+      "title": "Beyond Paradise",
+      "type": "series",
       "status": "watching",
       "platform": "Prime Video",
       "date": "2026-12-25",
-      "minutes": 23,
-      "progress": 76,
-      "resume": "https://www.primevideo.com/region/eu/detail/0PE8Y3OUVM19HQ4CM8QVH6HM2H"
+      "minutes": 142,
+      "episodes": 1,
+      "lastEp": "Season 1",
+      "language": "British",
+      "resume": "https://www.primevideo.com/region/eu/detail/0PE8Y3OUVM19HQ4CM8QVH6HM2H",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
+      "pick": "Good to watch",
+      "why": "Cosy spin-off of Death in Paradise"
     },
     {
       "title": "The Hunting Wives",
@@ -191,21 +196,6 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2026-12-21"
-    },
-    {
-      "title": "Beyond Paradise",
-      "type": "series",
-      "status": "watching",
-      "platform": "Prime Video",
-      "date": "2026-12-21",
-      "minutes": 119,
-      "episodes": 1,
-      "lastEp": "Season 1",
-      "language": "British",
-      "resume": "https://www.primevideo.com/detail/0PE8Y3OUVM19HQ4CM8QVH6HM2H",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/633c4d860216b53faa2beb2973c3bc525c0da0f034d3b781c13fe510236039b6.jpg",
-      "pick": "Good to watch",
-      "why": "Cosy spin-off of Death in Paradise"
     },
     {
       "title": "Iron Man",
