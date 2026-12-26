@@ -615,7 +615,6 @@
       "minutes": 3,
       "progress": 4,
       "resume": "https://www.primevideo.com/detail/0HSU2MBUM9YF7PS5CBP59F27UK",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/88432c513a5f51989405e6a384fae6443012cfd34a894e66ada6af236cf127d6.jpg",
       "updated": "2026-11-23T17:49:12.534Z"
     },
     {
@@ -873,7 +872,6 @@
       "date": "2026-10-24",
       "lastEp": "Season 1",
       "resume": "https://www.primevideo.com/region/eu/detail/0H2DDYAPU71IM3Q94KEEXEBGSN",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/c10f729266b1fbacd89fb3e3f468f3a20a6b95cec376eddeceafd96ec4a0e9b9.jpg",
       "updated": "2026-11-23T17:26:28.181Z"
     },
     {
@@ -1065,8 +1063,7 @@
       "status": "paused",
       "platform": "Prime Video",
       "date": "2026-10-18",
-      "resume": "https://www.primevideo.com/detail/0K2MF62NJL76Q54YS0KEABBDVZ",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/6d0d1f4836544a45337d07a91ac2249fa69c3f2bcca9f24b8bf0664b022b5ada.png"
+      "resume": "https://www.primevideo.com/detail/0K2MF62NJL76Q54YS0KEABBDVZ"
     },
     {
       "title": "I Would Rather Die - Season 1",
@@ -1147,7 +1144,7 @@
       "lastEp": "Season 1",
       "language": "English",
       "resume": "https://www.primevideo.com/detail/0QHLPZ8O1W9VTEDNG03QCGAPI2",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/40e274a42079222c662efded33193ca4baef6c6427e47d67b3c88d4b187a00ab.jpg",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611660.jpg",
       "rating": 10.0,
       "updated": "2026-11-23T17:29:08.565Z"
     },
