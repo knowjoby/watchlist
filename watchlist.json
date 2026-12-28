@@ -4,7 +4,8 @@
     {
       "title": "Vincenzo",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
+      "rating": 7.0,
       "platform": "Netflix",
       "date": "2026-12-28",
       "minutes": 120,
@@ -26,9 +27,27 @@
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/f72f91f374eb20f04b60ebfab54d237d60b547c0b43fb4f1a5571e7d5a6cac04.jpg"
     },
     {
+      "title": "Thor: Ragnarok",
+      "type": "movie",
+      "status": "logged",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "resume": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch"
+    },
+    {
+      "title": "The Martian",
+      "type": "movie",
+      "status": "logged",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "resume": "https://www.hotstar.com/in/movies/the-martian/1770002321/watch",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
+    },
+    {
       "title": "The Grinch",
       "type": "movie",
-      "status": "watching",
+      "status": "watched",
+      "rating": 9.0,
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "minutes": 54,
@@ -38,9 +57,17 @@
       "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_Grinch%2C_final_poster.jpg"
     },
     {
+      "title": "Speed",
+      "type": "movie",
+      "status": "logged",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "resume": "https://www.hotstar.com/in/movies/speed/1770000923/watch"
+    },
+    {
       "title": "REACHER (TV) - SEASON 01",
       "type": "series",
-      "status": "watching",
+      "status": "logged",
       "platform": "Prime Video",
       "date": "2026-12-28",
       "resume": "https://www.primevideo.com/detail/0RTZ57DQ6PBHH29UN5JS7U7CW4",
@@ -49,7 +76,7 @@
     {
       "title": "Ludwig",
       "type": "series",
-      "status": "watching",
+      "status": "logged",
       "platform": "Prime Video",
       "date": "2026-12-28",
       "resume": "https://www.primevideo.com/detail/0NF31OA2QT6IJ75M4KAY56AV9Z",
@@ -66,7 +93,7 @@
     {
       "title": "Harry Potter and the Philosopher's Stone",
       "type": "series",
-      "status": "watching",
+      "status": "paused",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "minutes": 49,
@@ -75,7 +102,7 @@
     {
       "title": "Harry Potter And The Goblet Of Fire",
       "type": "movie",
-      "status": "watching",
+      "status": "paused",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "minutes": 39,
@@ -85,7 +112,7 @@
     {
       "title": "Harry Potter and The Chamber of Secrets: Extended Version",
       "type": "movie",
-      "status": "watching",
+      "status": "paused",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "minutes": 8,
@@ -93,9 +120,19 @@
       "resume": "https://www.hotstar.com/in/movies/harry-potter-and-the-chamber-of-secrets-extended-version/1271730114/watch"
     },
     {
+      "title": "Black Doves",
+      "type": "series",
+      "status": "logged",
+      "platform": "Netflix",
+      "date": "2026-12-28",
+      "language": "English",
+      "resume": "https://www.netflix.com/watch/81693274",
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcGs-CzgpIiQpl094XR22Swk1UUdWNOiPb28T9PBLzRUJqDcmedYVyB2L_o6SNk1Nj6EMv_rSIg-OcnshcQFJzNCoj2LzMuTDOqnP_30A85vMa-dlUMPUbz0Cw.jpg?r=60d"
+    },
+    {
       "title": "Andor",
       "type": "series",
-      "status": "watching",
+      "status": "logged",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "lastEp": "S1 E1 of 12",
