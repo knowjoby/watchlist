@@ -33,13 +33,23 @@
       "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/the-sorting-hat/1271738858/watch"
     },
     {
+      "title": "Harry Potter And The Goblet Of Fire",
+      "type": "movie",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "minutes": 2,
+      "progress": 2,
+      "resume": "https://www.hotstar.com/in/movies/harry-potter-and-the-goblet-of-fire/1971000404/watch"
+    },
+    {
       "title": "Harry Potter and The Chamber of Secrets: Extended Version",
       "type": "movie",
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-28",
-      "minutes": 6,
-      "progress": 5,
+      "minutes": 8,
+      "progress": 6,
       "resume": "https://www.hotstar.com/in/movies/harry-potter-and-the-chamber-of-secrets-extended-version/1271730114/watch"
     },
     {
