@@ -32,9 +32,21 @@
       "status": "logged",
       "platform": "JioHotstar",
       "date": "2026-12-28",
-      "minutes": 2,
-      "progress": 3,
+      "minutes": 3,
+      "progress": 4,
       "resume": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch"
+    },
+    {
+      "title": "The White Lotus",
+      "type": "series",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "minutes": 0,
+      "lastEp": "S1 E2 of 6",
+      "language": "English",
+      "resume": "https://www.hotstar.com/in/shows/the-white-lotus/1971002873/the-white-lotus/1971108141/watch",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393876.jpg"
     },
     {
       "title": "The Martian",
