@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
+      "type": "series",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/watch"
+    },
     {
       "title": "Iron Man",
       "type": "movie",
