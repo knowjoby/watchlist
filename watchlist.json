@@ -29,11 +29,11 @@
     {
       "title": "Thor: Ragnarok",
       "type": "movie",
-      "status": "logged",
+      "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-28",
-      "minutes": 4,
-      "progress": 5,
+      "minutes": 8,
+      "progress": 9,
       "resume": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch"
     },
     {
