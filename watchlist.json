@@ -38,6 +38,24 @@
       "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_Grinch%2C_final_poster.jpg"
     },
     {
+      "title": "REACHER (TV) - SEASON 01",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-28",
+      "resume": "https://www.primevideo.com/detail/0RTZ57DQ6PBHH29UN5JS7U7CW4",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/5cccfdf37bf7c0298fad9f90f7a124efffbd64375e71bbaa230f3be1cf8105a2.jpg"
+    },
+    {
+      "title": "Ludwig",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2026-12-28",
+      "resume": "https://www.primevideo.com/detail/0NF31OA2QT6IJ75M4KAY56AV9Z",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/67328e200744b8f949685e12b6b37f335864c795f1afce7148e16aea3feaa3c6.jpg"
+    },
+    {
       "title": "Inside Out",
       "type": "movie",
       "status": "watching",
@@ -73,6 +91,17 @@
       "minutes": 8,
       "progress": 6,
       "resume": "https://www.hotstar.com/in/movies/harry-potter-and-the-chamber-of-secrets-extended-version/1271730114/watch"
+    },
+    {
+      "title": "Andor",
+      "type": "series",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "lastEp": "S1 E1 of 12",
+      "language": "English",
+      "resume": "https://www.hotstar.com/in/shows/andor/1260103701/andor/1260103764/watch",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411766.jpg"
     },
     {
       "title": "Iron Man",
