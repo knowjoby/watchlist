@@ -14,21 +14,22 @@
       "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_Grinch%2C_final_poster.jpg"
     },
     {
-      "title": "JioHotstar - Watch TV Shows, Movies, Specials, Live Cricket & Football",
-      "type": "series",
-      "status": "watching",
-      "platform": "JioHotstar",
-      "date": "2026-12-28",
-      "minutes": 44,
-      "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/watch"
-    },
-    {
       "title": "Inside Out",
       "type": "movie",
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "resume": "https://www.hotstar.com/in/movies/inside-out/1260018307/watch"
+    },
+    {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "type": "series",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "minutes": 47,
+      "lastEp": "S1 E1",
+      "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/the-boy-who-lived/1271738854/watch"
     },
     {
       "title": "Iron Man",
