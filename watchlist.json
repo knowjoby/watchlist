@@ -27,9 +27,20 @@
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-28",
-      "minutes": 47,
-      "lastEp": "S1 E1",
-      "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/the-boy-who-lived/1271738854/watch"
+      "minutes": 49,
+      "lastEp": "S1 E2",
+      "progress": 4,
+      "resume": "https://www.hotstar.com/in/shows/harry-potter-and-the-philosophers-stone/1271729195/the-sorting-hat/1271738858/watch"
+    },
+    {
+      "title": "Harry Potter and The Chamber of Secrets: Extended Version",
+      "type": "movie",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2026-12-28",
+      "minutes": 0,
+      "progress": 1,
+      "resume": "https://www.hotstar.com/in/movies/harry-potter-and-the-chamber-of-secrets-extended-version/1271730114/watch"
     },
     {
       "title": "Iron Man",
