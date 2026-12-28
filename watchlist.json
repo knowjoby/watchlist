@@ -32,8 +32,8 @@
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2026-12-28",
-      "minutes": 17,
-      "progress": 23,
+      "minutes": 20,
+      "progress": 27,
       "resume": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch"
     },
     {
@@ -56,19 +56,6 @@
       "date": "2026-12-28",
       "resume": "https://www.hotstar.com/in/movies/the-martian/1770002321/watch",
       "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
-    },
-    {
-      "title": "The Grinch",
-      "type": "movie",
-      "status": "watched",
-      "rating": 9.0,
-      "platform": "JioHotstar",
-      "date": "2026-12-28",
-      "minutes": 54,
-      "progress": 91,
-      "nearEnd": true,
-      "resume": "https://www.hotstar.com/in/movies/the-grinch/1971000752/watch",
-      "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_Grinch%2C_final_poster.jpg"
     },
     {
       "title": "Speed",
@@ -95,14 +82,6 @@
       "date": "2026-12-28",
       "resume": "https://www.primevideo.com/detail/0NF31OA2QT6IJ75M4KAY56AV9Z",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/67328e200744b8f949685e12b6b37f335864c795f1afce7148e16aea3feaa3c6.jpg"
-    },
-    {
-      "title": "Inside Out",
-      "type": "movie",
-      "status": "watching",
-      "platform": "JioHotstar",
-      "date": "2026-12-28",
-      "resume": "https://www.hotstar.com/in/movies/inside-out/1260018307/watch"
     },
     {
       "title": "Harry Potter and the Philosopher's Stone",
