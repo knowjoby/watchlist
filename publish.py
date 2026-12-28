@@ -136,7 +136,11 @@ def captured(fm):
     i = base(fm["title"], k if k in ("movie", "series") else "unsorted")
     i["status"] = STATUS.get(str(fm.get("status", "")).lower(), "logged")
     if str(fm.get("auto status", "")).lower() in ("default", "laptop"):
-        i["auto"] = True  # Watching by default, not chosen: never outranks a status the owner set
+        i["auto"] = True  # automatic: Watching by default, not chosen: never outranks a status the owner set
+    if (n := num(fm.get("rating"))) and 0 < n <= 10:
+        i["rating"] = round(n, 1)
+    if fm.get("auto played"):
+        i["autoPlayed"] = str(fm["auto played"])
     if fm.get("platform"):
         i["platform"] = str(fm["platform"])[:40]
     if (d := date_of(fm.get("date"))):
@@ -259,7 +263,9 @@ def merge(items, new, fuzzy=False):
         items[key] = new
         return
     m = {**old, **{k: v for k, v in new.items() if k not in ("title", "type", "status", "date", "poster", "auto")}}
-    if new["status"] != "logged" and (not new.get("auto") or old["status"] == "logged"):
+    # Really played since it was put on Want to watch: what was watched says more than the old wish.
+    started = new["status"] == "want" and old.get("autoPlayed", "")[:19] > (new.get("updated") or "")[:19]
+    if not started and new["status"] != "logged" and (not new.get("auto") or old["status"] == "logged"):
         m["status"] = new["status"]
         m["auto"] = new.get("auto")
     if new.get("date", "") > old.get("date", ""):
@@ -346,7 +352,7 @@ def collect():
                     t[f] = i[f]
             del items[k]
     for i in items.values():
-        i.pop("auto", None)
+        i.pop("auto", None); i.pop("autoPlayed", None)
     return sorted(items.values(), key=lambda i: (i.get("date", ""), i["title"].lower()), reverse=True)
 
 

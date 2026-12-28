@@ -1,0 +1,891 @@
+[
+ {
+  "title": "3 Body Problem",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81024821"
+ },
+ {
+  "title": "A Man on the Inside",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81677257"
+ },
+ {
+  "title": "Adolescence",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81756069"
+ },
+ {
+  "title": "Black Doves",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81682935"
+ },
+ {
+  "title": "Black Mirror",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/70264888"
+ },
+ {
+  "title": "Brooklyn Nine-Nine",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/70281562"
+ },
+ {
+  "title": "Carry-On",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81476963"
+ },
+ {
+  "title": "Dept. Q",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81487660"
+ },
+ {
+  "title": "Dune",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81199139"
+ },
+ {
+  "title": "Enola Holmes",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81277950"
+ },
+ {
+  "title": "Extraction",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/80230399"
+ },
+ {
+  "title": "Extraction 2",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81098494"
+ },
+ {
+  "title": "Fool Me Once",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81588093"
+ },
+ {
+  "title": "Glass Onion",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81458416"
+ },
+ {
+  "title": "Hit Man",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81728840"
+ },
+ {
+  "title": "Hostage",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81696688"
+ },
+ {
+  "title": "I Care a Lot",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81350429"
+ },
+ {
+  "title": "Inception",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/70131314"
+ },
+ {
+  "title": "Interstellar",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/70305903"
+ },
+ {
+  "title": "Leave the World Behind",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81314956"
+ },
+ {
+  "title": "Mindhunter",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/80114855"
+ },
+ {
+  "title": "Missing You",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81258639"
+ },
+ {
+  "title": "Narcos",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/80025172"
+ },
+ {
+  "title": "Ozark",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/80117552"
+ },
+ {
+  "title": "Rebel Ridge",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81157729"
+ },
+ {
+  "title": "Red Notice",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81161626"
+ },
+ {
+  "title": "Safe",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/80201500"
+ },
+ {
+  "title": "Space Force",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81021929"
+ },
+ {
+  "title": "Stay Close",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81289581"
+ },
+ {
+  "title": "Stranger Things",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/80057281"
+ },
+ {
+  "title": "The Adam Project",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81309354"
+ },
+ {
+  "title": "The Diplomat",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81288983"
+ },
+ {
+  "title": "The Gray Man",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81160697"
+ },
+ {
+  "title": "The Killer",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/80234448"
+ },
+ {
+  "title": "The Old Guard",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81038963"
+ },
+ {
+  "title": "The Recruit",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81396545"
+ },
+ {
+  "title": "The Residence",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81005297"
+ },
+ {
+  "title": "The Stranger",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81001209"
+ },
+ {
+  "title": "The Thursday Murder Club",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81751137"
+ },
+ {
+  "title": "The Trial of the Chicago 7",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81043755"
+ },
+ {
+  "title": "Untamed",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81575641"
+ },
+ {
+  "title": "Wake Up Dead Man",
+  "platform": "Netflix",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.netflix.com/watch/81458424"
+ },
+ {
+  "title": "Zero Day",
+  "platform": "Netflix",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.netflix.com/watch/81598435"
+ },
+ {
+  "title": "Beyond Paradise",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0SA7CGMBX14F4JRLRXJGA4GXCQ?autoplay=1&t=0"
+ },
+ {
+  "title": "The Assassin",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0HDICL088BVCXDEB94606VC243?autoplay=1&t=0"
+ },
+ {
+  "title": "The Chelsea Detective",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0R0S64G6EHFD6R7MI7VA4O65ZS?autoplay=1&t=0"
+ },
+ {
+  "title": "Death in Paradise",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0OBU82FVR2J39NK8NC9ON12CZP?autoplay=1&t=0"
+ },
+ {
+  "title": "Kill Jackie",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0O6VFXR5UJTONH0JMSW29SIU92?autoplay=1&t=0"
+ },
+ {
+  "title": "Ludwig",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0T6GTD4A7XI7X7F0ORNC7K38VS?autoplay=1&t=0"
+ },
+ {
+  "title": "Top of the Lake",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0TTL5Y6EL866RU6WR9TU87G1O1?autoplay=1&t=0"
+ },
+ {
+  "title": "Wallander",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0KNT5XAW6C2PHV3G7QTJEE86BY?autoplay=1&t=0"
+ },
+ {
+  "title": "The Office UK",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0OLVF23O1ZC3RI8SLK0H6BUBEV?autoplay=1&t=0"
+ },
+ {
+  "title": "Extras",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0HFX549LA63ON8G478Z17DE9YC?autoplay=1&t=0"
+ },
+ {
+  "title": "Planet Earth III",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0NEJ0IADB4SEZES91Q4CZIWLAJ?autoplay=1&t=0"
+ },
+ {
+  "title": "Restless",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0TSIPZ588RK07PMP1THPLXHG1B?autoplay=1&t=0"
+ },
+ {
+  "title": "Kingdom",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0KUL46V5NGMFL7Q40D177RY1OW?autoplay=1&t=0"
+ },
+ {
+  "title": "Time",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0PRMJX7BQFPPI8EMEMGELMN0R8?autoplay=1&t=0"
+ },
+ {
+  "title": "The Count Of Monte Cristo",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0JH4H6735CA53Q3CT3O5J6KHNJ?autoplay=1&t=0"
+ },
+ {
+  "title": "The Split",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0FM1YYC83X5I3FWFD9X4X2TRVZ?autoplay=1&t=0"
+ },
+ {
+  "title": "Blackadder",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0RIK8OP73Q2Z4YPR2R2OSTETGG?autoplay=1&t=0"
+ },
+ {
+  "title": "Yes Minister",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0JS6O9RN7BQZ5SO9T5JUGZS1VW?autoplay=1&t=0"
+ },
+ {
+  "title": "Father Brown",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0QCLKNI48ZC5YX93EG44TPPBSN?autoplay=1&t=0"
+ },
+ {
+  "title": "Silent Witness",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0M2T8ELGGFZSBT2DPZ19UI1SFG?autoplay=1&t=0"
+ },
+ {
+  "title": "Mr. Bean",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0OMEY3PE60CGYOJXVCGEGC3EHD?autoplay=1&t=0"
+ },
+ {
+  "title": "Lynley",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0ITUZPBDVX833NLHBIK96UHAV6?autoplay=1&t=0"
+ },
+ {
+  "title": "Sister Boniface Mysteries",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0TDBXQI2Q93W4DHK6I1ETBJEX2?autoplay=1&t=0"
+ },
+ {
+  "title": "Unforgotten",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0P1N7MP4KTXA62QDZC0P321JYZ?autoplay=1&t=0"
+ },
+ {
+  "title": "Midsomer Murders",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0GVQIPYB8LLXZ3RG4AO2FOAT9X?autoplay=1&t=0"
+ },
+ {
+  "title": "The Gold",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0H0ZOXJOCP3LZKWZ08FDV5OU9M?autoplay=1&t=0"
+ },
+ {
+  "title": "Return to Paradise",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0NXZI9KWMNBLS035B6VQN7QOQ2?autoplay=1&t=0"
+ },
+ {
+  "title": "Death Valley",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0I9M0N0EREB7HV0M3QX7U69VZZ?autoplay=1&t=0"
+ },
+ {
+  "title": "DCI Banks",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0QI8DAS9OFA8V0NYEUFQZTR50Q?autoplay=1&t=0"
+ },
+ {
+  "title": "Sherwood",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0LRJO2ZELW3O8QZ8ATJM7HEGQZ?autoplay=1&t=0"
+ },
+ {
+  "title": "Vienna Blood",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0H2L93GBT3B2MYSA7YU8MFJDM7?autoplay=1&t=0"
+ },
+ {
+  "title": "Criminal Justice",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.primevideo.com/detail/0IE4DPUGLJFZ16M711RXZ8V9PI?autoplay=1&t=0"
+ },
+ {
+  "title": "Ghosts",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0TIT0PNAEVWA09PHXP50OCECKP?autoplay=1&t=0"
+ },
+ {
+  "title": "'Allo 'Allo!",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0L6KVEFSO23YALZXNFRDRCLUM1?autoplay=1&t=0"
+ },
+ {
+  "title": "Coupling",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0FWNQ37L60URN475HCBS92SO0C?autoplay=1&t=0"
+ },
+ {
+  "title": "Mammoth",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0IJ9FSGZYOBK0K5TDN0D3L1NKW?autoplay=1&t=0"
+ },
+ {
+  "title": "Friday Night Dinner",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0K0ET76FIQ04QXL3X4BOAYCUCF?autoplay=1&t=0"
+ },
+ {
+  "title": "Twenty Twenty Six",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0PT2O6MCBK146DM71BH0U6XB9L?autoplay=1&t=0"
+ },
+ {
+  "title": "The Cleaner",
+  "platform": "BBC Player",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.primevideo.com/detail/0OMNYTCLMMRCUP1JZWLYCPLDFS?autoplay=1&t=0"
+ },
+ {
+  "title": "Andor",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/andor/1260103701/andor/1260103764/watch"
+ },
+ {
+  "title": "Shogun",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/shogun/1260164623/shogun/1260164624/watch"
+ },
+ {
+  "title": "Loki",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/loki/1260063451/loki/1260063525/watch"
+ },
+ {
+  "title": "WandaVision",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/wandavision/1260051344/wandavision/1260051735/watch"
+ },
+ {
+  "title": "Hawkeye",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/hawkeye/1260073683/hawkeye/1260073689/watch"
+ },
+ {
+  "title": "Ahsoka",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/ahsoka/1260145567/ahsoka/1260145568/watch"
+ },
+ {
+  "title": "Only Murders in the Building",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/only-murders-in-the-building/1260067362/only-murders-in-the-building/1260067364/watch"
+ },
+ {
+  "title": "Alien: Earth",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/alien-earth/1271381985/alien-earth/1271381988/watch"
+ },
+ {
+  "title": "Abbott Elementary",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/abbott-elementary/1260078117/abbott-elementary/1260078120/watch"
+ },
+ {
+  "title": "Modern Family",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/modern-family/8549/modern-family/1770001055/watch"
+ },
+ {
+  "title": "How I Met Your Mother",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/how-i-met-your-mother/8323/how-i-met-your-mother/1770001281/watch"
+ },
+ {
+  "title": "Paradise",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/paradise/1271343431/paradise/1271343433/watch"
+ },
+ {
+  "title": "Homeland",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/homeland/8534/homeland/1770001959/watch"
+ },
+ {
+  "title": "Prison Break",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/prison-break/8536/prison-break/1770001431/watch"
+ },
+ {
+  "title": "Daredevil: Born Again",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/daredevil-born-again/1271337449/daredevil-born-again/1271337450/watch"
+ },
+ {
+  "title": "Will Trent",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/will-trent/1260127438/will-trent/1260127440/watch"
+ },
+ {
+  "title": "The Last of Us",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/the-last-of-us/1971002868/the-last-of-us/1271406076/watch"
+ },
+ {
+  "title": "True Detective",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/true-detective/1971002860/true-detective/1971108092/watch"
+ },
+ {
+  "title": "Chernobyl",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/chernobyl/1971002867/chernobyl/1971018264/watch"
+ },
+ {
+  "title": "Succession",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/succession/1971002875/succession/1971064378/watch"
+ },
+ {
+  "title": "The White Lotus",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/the-white-lotus/1971002873/the-white-lotus/1971108141/watch"
+ },
+ {
+  "title": "Mare of Easttown",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/shows/mare-of-easttown/1971002858/mare-of-easttown/1971064461/watch"
+ },
+ {
+  "title": "Game of Thrones",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/game-of-thrones/1971002880/game-of-thrones/1971035009/watch"
+ },
+ {
+  "title": "House of the Dragon",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/house-of-the-dragon/1971002877/house-of-the-dragon/1271654364/watch"
+ },
+ {
+  "title": "Barry",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/barry/1971002885/barry/1971018366/watch"
+ },
+ {
+  "title": "Poker Face",
+  "platform": "JioHotstar",
+  "type": "series",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/shows/poker-face/1971003009/poker-face/1971065163/watch"
+ },
+ {
+  "title": "Iron Man 2",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/iron-man-2/1660000039/watch"
+ },
+ {
+  "title": "Captain America: The Winter Soldier",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/movies/captain-america-the-winter-soldier/1260016410/watch"
+ },
+ {
+  "title": "Thor: Ragnarok",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch"
+ },
+ {
+  "title": "Black Panther",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/black-panther/1660010672/watch"
+ },
+ {
+  "title": "Rogue One",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/rogue-one-a-star-wars-story/1260018354/watch"
+ },
+ {
+  "title": "Guardians of the Galaxy",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/guardians-of-the-galaxy/1260018294/watch"
+ },
+ {
+  "title": "Star Wars: A New Hope",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/star-wars-a-new-hope/1260016021/watch"
+ },
+ {
+  "title": "Free Guy",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/free-guy/1260071301/watch"
+ },
+ {
+  "title": "The Martian",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/the-martian/1770002321/watch"
+ },
+ {
+  "title": "Logan",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/logan/1770016994/watch"
+ },
+ {
+  "title": "Ford v Ferrari",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/ford-v-ferrari/1260029222/watch"
+ },
+ {
+  "title": "Kingsman",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/kingsman-the-secret-service/1770000287/watch"
+ },
+ {
+  "title": "Avatar",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/avatar/1770000948/watch"
+ },
+ {
+  "title": "Prey",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/prey/1260105199/watch"
+ },
+ {
+  "title": "The Grand Budapest Hotel",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/the-grand-budapest-hotel/1770000334/watch"
+ },
+ {
+  "title": "Oppenheimer",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/oppenheimer/1971011128/watch"
+ },
+ {
+  "title": "Night at the Museum",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 1,
+  "url": "https://www.hotstar.com/in/movies/night-at-the-museum/1770000749/watch"
+ },
+ {
+  "title": "Die Hard",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/movies/die-hard/1770001194/watch"
+ },
+ {
+  "title": "Speed",
+  "platform": "JioHotstar",
+  "type": "movie",
+  "weight": 3,
+  "url": "https://www.hotstar.com/in/movies/speed/1770000923/watch"
+ }
+]

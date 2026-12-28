@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surprise Me — knowjoby</title>
+<meta name="description" content="Tired of scrolling? One click plays a random English movie or series on Netflix, BBC Player or JioHotstar.">
+<meta name="theme-color" content="#d81e5b">
+<link rel="icon" href="surprise-icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#fafaf9;--card:#fff;--fg:#1c1917;--muted:#57534e;--line:#d6d3d1;--accent:#c2185b}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0a09;--card:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--line:#44403c;--accent:#ff7aa8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:560px;margin:0 auto;padding:32px 16px 64px;text-align:center}
+a{color:var(--accent)}
+.back{display:block;text-align:left;font-size:14px;margin-bottom:28px}
+h1{margin:0 0 6px;font-size:clamp(30px,7vw,42px);letter-spacing:-.02em}
+.sub{margin:0 auto 24px;color:var(--muted);max-width:42ch}
+#go{font:inherit;color:inherit;background:none;border:0;padding:8px;cursor:pointer;border-radius:40px}
+#go img{display:block;width:min(220px,58vw);height:auto;margin:0 auto}
+#go strong{display:block;font-size:20px}
+#go:hover img{transform:scale(1.03)}
+#go:focus-visible,label:focus-within,.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){#go img{transition:transform .2s}.roll img{animation:roll .5s ease-out}@keyframes roll{50%{transform:rotate(200deg) scale(.85)}to{transform:rotate(360deg)}}}
+#pick{min-height:128px;margin:20px 0}
+#pick h2{margin:0;font-size:24px;overflow-wrap:anywhere}
+#pick p{margin:2px 0 12px;color:var(--muted)}
+.act{display:inline-block;font:inherit;font-size:15px;padding:8px 16px;margin:0 3px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;cursor:pointer}
+fieldset{border:0;padding:0;margin:0 0 14px}
+legend{width:100%;font-size:14px;color:var(--muted);margin-bottom:6px}
+label{display:inline-block;margin:0 2px 6px;border-radius:999px;cursor:pointer}
+label input{position:absolute;opacity:0}
+label span{display:block;padding:6px 14px;font-size:14.5px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+label input:checked+span{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+footer{margin-top:32px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="./">← Watchlist</a>
+<h1>Surprise Me</h1>
+<p class="sub">Stop scrolling. Click the die and a random English movie or series starts playing.</p>
+<button id="go" type="button"><img src="surprise-icon.svg" width="220" height="220" alt=""><strong>Play something</strong></button>
+<div id="pick" aria-live="polite"></div>
+<fieldset id="kind"><legend>What are you in the mood for?</legend></fieldset>
+<fieldset id="plat"><legend>Services you have</legend></fieldset>
+<footer>
+<p>You need to be signed in to each service in this browser. BBC Player plays through Prime Video. Links were checked in India, so some titles may be missing elsewhere.</p>
+<p>Your choices and past picks stay in this browser. Prefer a Mac app? <a href="https://github.com/knowjoby/surprise-me">Get it on GitHub</a>.</p>
+</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),PLAT=["Netflix","BBC Player","JioHotstar"],KIND=[["","Anything"],["movie","Movie"],["series","Series"]];
+let mem={plat:PLAT,kind:"",past:[],hide:[]};try{mem={...mem,...JSON.parse(localStorage.surpriseMe||"{}")}}catch{}
+const save=()=>{try{localStorage.surpriseMe=JSON.stringify(mem)}catch{}};
+const opt=(box,type,value,text,on)=>{const l=document.createElement("label"),i=document.createElement("input"),s=document.createElement("span");i.type=type;i.name=box;i.value=value;i.checked=on;s.textContent=text;l.append(i,s);$("#"+box).append(l)};
+KIND.forEach(([v,t])=>opt("kind","radio",v,t,v===mem.kind));PLAT.forEach(p=>opt("plat","checkbox",p,p,mem.plat.includes(p)));
+$("#kind").onchange=e=>{mem.kind=e.target.value;save()};
+$("#plat").onchange=()=>{mem.plat=[...document.querySelectorAll("#plat input:checked")].map(i=>i.value);save()};
+const any=a=>a[Math.floor(Math.random()*a.length)];
+function weighted(a){let n=Math.random()*a.reduce((s,t)=>s+t.weight,0);return a.find(t=>(n-=t.weight)<0)||a[0]}
+function choose(list){
+  const pool=list.filter(t=>mem.plat.includes(t.platform)&&(!mem.kind||t.type===mem.kind)&&!mem.hide.includes(t.url));
+  const fresh=pool.filter(t=>!mem.past.includes(t.url)),from=fresh.length?fresh:pool;
+  if(!from.length)return null;
+  const p=any([...new Set(from.map(t=>t.platform))]);return weighted(from.filter(t=>t.platform===p));
+}
+function say(title,line,...acts){const h=document.createElement("h2"),p=document.createElement("p");h.textContent=title;p.textContent=line;$("#pick").replaceChildren(h,p,...acts)}
+function act(text,fn){const b=document.createElement("button");b.type="button";b.className="act";b.textContent=text;b.onclick=fn;return b}
+let titles=null;
+fetch("surprise-titles.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>titles=d).catch(()=>say("Couldn't load the titles","Check your connection and reload the page."));
+function play(){
+  if(!titles)return;
+  const t=choose(titles);
+  if(!t){if(!mem.plat.length)say("No service chosen","Pick at least one service below.");
+    else if(!titles.some(t=>mem.plat.includes(t.platform)&&(!mem.kind||t.type===mem.kind)))say(`No ${mem.kind==="movie"?"movies":"series"} here`,"The services you chose have none in this list. Add another one below.");
+    else say("Nothing left to pick","You've hidden every title that fits.",act("Bring hidden titles back",()=>{mem.hide=[];save();$("#pick").replaceChildren()}));return}
+  mem.past=[...mem.past,t.url].slice(-40);save();
+  $("#go").classList.remove("roll");void $("#go").offsetWidth;$("#go").classList.add("roll");
+  window.open(t.url,"surprise");
+  const a=document.createElement("a");a.className="act";a.href=t.url;a.target="surprise";a.textContent="Open it again";
+  say(t.title,`${t.type==="movie"?"Movie":"Series"} on ${t.platform}`,a,act("Never pick this",()=>{mem.hide.push(t.url);save();say("Hidden",`${t.title} won't come up again.`)}));
+}
+$("#go").onclick=play;
+</script>
+</body>
+</html>
