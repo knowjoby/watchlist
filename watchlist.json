@@ -14,6 +14,28 @@
       "updated": "2026-12-29T08:15:36.476Z"
     },
     {
+      "title": "Speed",
+      "type": "movie",
+      "status": "watched",
+      "platform": "JioHotstar",
+      "date": "2026-12-29",
+      "minutes": 0,
+      "progress": 33,
+      "resume": "https://www.hotstar.com/in/movies/speed/1770000923/watch",
+      "updated": "2026-12-29T08:17:08.660Z"
+    },
+    {
+      "title": "Restless",
+      "type": "series",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2026-12-29",
+      "minutes": 1,
+      "language": "British",
+      "resume": "https://www.primevideo.com/detail/0G2VEBPWWTYEDYC7TW699U0AZC",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/d6364d8e9b25f4d843cc57540c2928410780b76c8a202cf1cd1ddeaee5bbc8eb.jpg"
+    },
+    {
       "title": "Vincenzo",
       "type": "series",
       "status": "paused",
@@ -31,12 +53,13 @@
     {
       "title": "Top of the Lake",
       "type": "series",
-      "status": "watching",
+      "status": "dropped",
       "platform": "Prime Video",
       "date": "2026-12-28",
       "language": "British",
       "resume": "https://www.primevideo.com/detail/0TTL5Y6EL866RU6WR9TU87G1O1",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f72f91f374eb20f04b60ebfab54d237d60b547c0b43fb4f1a5571e7d5a6cac04.jpg"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/f72f91f374eb20f04b60ebfab54d237d60b547c0b43fb4f1a5571e7d5a6cac04.jpg",
+      "updated": "2026-12-29T08:17:42.746Z"
     },
     {
       "title": "The White Lotus",
@@ -61,21 +84,15 @@
       "updated": "2026-12-29T08:16:01.271Z"
     },
     {
-      "title": "Speed",
-      "type": "movie",
-      "status": "logged",
-      "platform": "JioHotstar",
-      "date": "2026-12-28",
-      "resume": "https://www.hotstar.com/in/movies/speed/1770000923/watch"
-    },
-    {
       "title": "REACHER (TV) - SEASON 01",
       "type": "series",
-      "status": "logged",
+      "status": "watched",
       "platform": "Prime Video",
       "date": "2026-12-28",
       "resume": "https://www.primevideo.com/detail/0RTZ57DQ6PBHH29UN5JS7U7CW4",
-      "poster": "https://m.media-amazon.com/images/S/pv-target-images/5cccfdf37bf7c0298fad9f90f7a124efffbd64375e71bbaa230f3be1cf8105a2.jpg"
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/5cccfdf37bf7c0298fad9f90f7a124efffbd64375e71bbaa230f3be1cf8105a2.jpg",
+      "rating": 6.0,
+      "updated": "2026-12-29T08:17:27.599Z"
     },
     {
       "title": "Ludwig",
