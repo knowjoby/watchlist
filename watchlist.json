@@ -4,14 +4,14 @@
     {
       "title": "Thor: Ragnarok",
       "type": "movie",
-      "status": "watching",
+      "status": "watched",
       "platform": "JioHotstar",
       "date": "2026-12-29",
-      "minutes": 54,
-      "progress": 73,
+      "minutes": 57,
+      "progress": 77,
       "resume": "https://www.hotstar.com/in/movies/thor-ragnarok/1660010577/watch",
       "rating": 5.0,
-      "updated": "2026-12-28T16:40:09.811Z"
+      "updated": "2026-12-29T08:15:36.476Z"
     },
     {
       "title": "Vincenzo",
@@ -53,11 +53,12 @@
     {
       "title": "The Martian",
       "type": "movie",
-      "status": "logged",
+      "status": "watched",
       "platform": "JioHotstar",
       "date": "2026-12-28",
       "resume": "https://www.hotstar.com/in/movies/the-martian/1770002321/watch",
-      "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg",
+      "updated": "2026-12-29T08:16:01.271Z"
     },
     {
       "title": "Speed",
