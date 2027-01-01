@@ -2,6 +2,16 @@
   "updated": "2027-01-01",
   "items": [
     {
+      "title": "Zero Day",
+      "type": "series",
+      "status": "logged",
+      "platform": "Netflix",
+      "date": "2027-01-01",
+      "language": "English",
+      "resume": "https://www.netflix.com/watch/81679067",
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABQ5epIRVNnCm-xTy3swo-0ky9Irwj7HiODJeGaLbQEofkRXwFGtXcTVV9b268e6XDchM0wDiodw6A5D-DDy39LIhLGOx1WW3hcBv2phItBPqCHBRbMqhdnFFhA.jpg?r=3d2"
+    },
+    {
       "title": "STEPHEN",
       "type": "movie",
       "status": "paused",
@@ -40,9 +50,9 @@
       "status": "watching",
       "platform": "Netflix",
       "date": "2027-01-01",
-      "minutes": 12,
+      "minutes": 13,
       "lastEp": "E1 · Every Breath You Take",
-      "progress": 63,
+      "progress": 70,
       "resume": "https://www.netflix.com/watch/81628546",
       "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABU5Rkzeh-1sumHg1fNjd4f85SLHo8mmIlziAECQbm1wJXX1xBl-Qt6AcfZ11L0ZFv4OikFsyIvirYSMbzX0wziJfRylphfgdS3ynWleNrQtIEjjrEgvYwO6_Ng.jpg?r=450"
     },
@@ -56,6 +66,30 @@
       "lastEp": "Season 1",
       "resume": "https://www.primevideo.com/detail/0FRIO44JPAG777KOWVU33CNNU4",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/47181b4e5143a4f0a4b938dc8705f1c17950200fe4b1d024cec49bf2936fc25f.jpg"
+    },
+    {
+      "title": "Criminal Justice - Season 1",
+      "type": "series",
+      "status": "watching",
+      "platform": "Prime Video",
+      "date": "2027-01-01",
+      "lastEp": "Season 1",
+      "resume": "https://www.primevideo.com/detail/0IE4DPUGLJFZ16M711RXZ8V9PI",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/e6d885eedffd9e5dd8915b3b1940416a4c0d19a2d9ee63d8c705e3f01ad7ce7e.jpg"
+    },
+    {
+      "title": "Ahsoka",
+      "type": "series",
+      "status": "logged",
+      "platform": "JioHotstar",
+      "date": "2027-01-01",
+      "minutes": 1,
+      "lastEp": "S1 E1 of 8",
+      "progress": 4,
+      "language": "English",
+      "newSeason": "Season 2 · from 2027-01-20",
+      "resume": "https://www.hotstar.com/in/shows/ahsoka/1260145567/ahsoka/1260145568/watch",
+      "poster": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592346.jpg"
     },
     {
       "title": "Thor: Ragnarok",
