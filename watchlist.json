@@ -83,12 +83,12 @@
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2027-01-01",
-      "minutes": 30,
-      "lastEp": "S1 E1 of 8",
-      "progress": 86,
+      "minutes": 32,
+      "episodes": 1,
+      "lastEp": "S1 E2 of 8",
       "language": "English",
       "newSeason": "Season 2 · from 2027-01-20",
-      "resume": "https://www.hotstar.com/in/shows/ahsoka/1260145567/ahsoka/1260145568/watch",
+      "resume": "https://www.hotstar.com/in/shows/ahsoka/1260145567/part-two/1260145569/watch",
       "poster": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592346.jpg"
     },
     {
