@@ -35,6 +35,27 @@
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTbSz4-mKMUFkbHRKCdGIC-jUPYPQlOVUle0SkigGfDHcPXmlxUa1vKbABN-GIzrk-2iGEXgLAcPKN6EDvDFgsiD1Or-JEpNTqkfj3fI9_0PT--hW7MFLLM_bA.jpg?r=d35"
     },
     {
+      "title": "Missing You",
+      "type": "series",
+      "status": "logged",
+      "platform": "Netflix",
+      "date": "2027-01-01",
+      "minutes": 1,
+      "resume": "https://www.netflix.com/watch/81628546",
+      "poster": "https://occ-0-3663-3662.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABU5Rkzeh-1sumHg1fNjd4f85SLHo8mmIlziAECQbm1wJXX1xBl-Qt6AcfZ11L0ZFv4OikFsyIvirYSMbzX0wziJfRylphfgdS3ynWleNrQtIEjjrEgvYwO6_Ng.jpg?r=450"
+    },
+    {
+      "title": "Death Valley",
+      "type": "series",
+      "status": "logged",
+      "platform": "Prime Video",
+      "date": "2027-01-01",
+      "minutes": 1,
+      "lastEp": "Season 1",
+      "resume": "https://www.primevideo.com/detail/0FRIO44JPAG777KOWVU33CNNU4",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/47181b4e5143a4f0a4b938dc8705f1c17950200fe4b1d024cec49bf2936fc25f.jpg"
+    },
+    {
       "title": "Thor: Ragnarok",
       "type": "movie",
       "status": "watched",
