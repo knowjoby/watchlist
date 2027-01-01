@@ -23,13 +23,23 @@
       "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABeUkOLSr45iNucVPZMyilvwIuVqLyq-aPcKex7fY4Y3XuNwIv_xMP1-xavfvFn0xgEkbLhGS0UyO2rA4B4JHaQAreyH0YSfXfDEZNvWv_fRpnzePdSkz_12GwA.jpg?r=1f7"
     },
     {
+      "title": "Star Wars: The Empire Strikes Back",
+      "type": "movie",
+      "status": "watching",
+      "platform": "JioHotstar",
+      "date": "2027-01-01",
+      "minutes": 0,
+      "progress": 29,
+      "resume": "https://www.hotstar.com/in/movies/star-wars-the-empire-strikes-back/1660010582/watch"
+    },
+    {
       "title": "Star Wars: A New Hope",
       "type": "movie",
       "status": "watching",
       "platform": "JioHotstar",
       "date": "2027-01-01",
       "minutes": 13,
-      "progress": 18,
+      "progress": 33,
       "resume": "https://www.hotstar.com/in/movies/star-wars-a-new-hope/1260016021/watch"
     },
     {
