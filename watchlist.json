@@ -4,7 +4,7 @@
     {
       "title": "STEPHEN",
       "type": "movie",
-      "status": "watching",
+      "status": "paused",
       "platform": "Netflix",
       "date": "2027-01-01",
       "minutes": 14,
@@ -22,6 +22,17 @@
       "language": "British",
       "resume": "https://www.primevideo.com/detail/0G2VEBPWWTYEDYC7TW699U0AZC",
       "poster": "https://m.media-amazon.com/images/S/pv-target-images/d6364d8e9b25f4d843cc57540c2928410780b76c8a202cf1cd1ddeaee5bbc8eb.jpg"
+    },
+    {
+      "title": "Mission: Impossible - The Final Reckoning",
+      "type": "movie",
+      "status": "watching",
+      "platform": "Netflix",
+      "date": "2027-01-01",
+      "minutes": 4,
+      "progress": 3,
+      "resume": "https://www.netflix.com/watch/81610575",
+      "poster": "https://occ-0-3662-3663.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABTbSz4-mKMUFkbHRKCdGIC-jUPYPQlOVUle0SkigGfDHcPXmlxUa1vKbABN-GIzrk-2iGEXgLAcPKN6EDvDFgsiD1Or-JEpNTqkfj3fI9_0PT--hW7MFLLM_bA.jpg?r=d35"
     },
     {
       "title": "Thor: Ragnarok",
